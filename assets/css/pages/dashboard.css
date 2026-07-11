@@ -1,0 +1,19 @@
+/* ============================================
+   MIND BODY DASHBOARD - DASHBOARD PAGE
+   ============================================ */
+
+.dashboard-hero {
+  margin-bottom: var(--spacing-lg);
+}
+
+.dashboard-stats {
+  margin-bottom: var(--spacing-lg);
+}
+
+.dashboard-main {
+  margin-bottom: var(--spacing-lg);
+}
+
+.dashboard-bottom {
+  margin-bottom: var(--spacing-lg);
+}

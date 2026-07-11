@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html class="dark" dir="rtl" lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>مايند بادي | لوحة التحكم</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap">
+  <link rel="stylesheet" href="../assets/css/main.css">
+  <link rel="stylesheet" href="../assets/css/pages/dashboard.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">تخطي إلى المحتوى الرئيسي</a>
+
+  <!-- Sidebar -->
+  <aside class="sidebar" role="navigation" aria-label="Sidebar navigation">
+    <div class="sidebar-brand">
+      <div class="sidebar-brand-logo">
+        <span class="material-symbols-outlined">psychology</span>
+      </div>
+      <div class="sidebar-brand-text">
+        <h1>مايند بادي</h1>
+        <p>نظام الإدارة الذكي</p>
+      </div>
+    </div>
+    <nav class="sidebar-nav">
+      <a href="dashboard.html" class="sidebar-nav-item active">
+        <span class="material-symbols-outlined filled">dashboard</span>
+        <span>نظرة عامة</span>
+      </a>
+      <a href="users.html" class="sidebar-nav-item">
+        <span class="material-symbols-outlined">group</span>
+        <span>المستخدمون</span>
+      </a>
+      <a href="ai-insights.html" class="sidebar-nav-item">
+        <span class="material-symbols-outlined">psychology</span>
+        <span>رؤى الذكاء الاصطناعي</span>
+      </a>
+      <a href="#" class="sidebar-nav-item">
+        <span class="material-symbols-outlined">fitness_center</span>
+        <span>المدربون</span>
+      </a>
+      <a href="analytics.html" class="sidebar-nav-item">
+        <span class="material-symbols-outlined">analytics</span>
+        <span>التقارير</span>
+      </a>
+      <a href="settings.html" class="sidebar-nav-item">
+        <span class="material-symbols-outlined">settings</span>
+        <span>الإعدادات</span>
+      </a>
+    </nav>
+    <div class="sidebar-footer">
+      <a href="#" class="sidebar-nav-item">
+        <span class="material-symbols-outlined">account_circle</span>
+        <span>الملف الشخصي</span>
+      </a>
+      <a href="login.html" class="sidebar-nav-item logout">
+        <span class="material-symbols-outlined">logout</span>
+        <span>تسجيل الخروج</span>
+      </a>
+    </div>
+  </aside>
+
+  <!-- Sidebar Overlay -->
+  <div class="sidebar-overlay"></div>
+
+  <!-- Sidebar Toggle -->
+  <button class="sidebar-toggle" aria-label="Toggle sidebar">
+    <span class="material-symbols-outlined">menu</span>
+  </button>
+
+  <!-- Main Content -->
+  <main id="main-content" class="main-content">
+    <!-- Header -->
+    <header class="header">
+      <div class="header-inner">
+        <div class="header-left">
+          <div class="header-search">
+            <span class="material-symbols-outlined header-search-icon">search</span>
+            <input type="text" placeholder="بحث عن بيانات أو مستخدمين..." aria-label="Search">
+          </div>
+          <nav class="header-nav" aria-label="Main navigation">
+            <a href="dashboard.html" class="header-nav-link active">لوحة التحكم</a>
+            <a href="analytics.html" class="header-nav-link">الإحصائيات</a>
+          </nav>
+        </div>
+        <div class="header-right">
+          <button class="header-quick-action">إجراء سريع</button>
+          <div class="header-actions">
+            <button class="header-action-btn" aria-label="Notifications">
+              <span class="material-symbols-outlined">notifications</span>
+              <span class="header-action-badge"></span>
+            </button>
+            <button class="header-action-btn" aria-label="Help">
+              <span class="material-symbols-outlined">help_outline</span>
+            </button>
+          </div>
+          <div class="header-user">
+            <div class="header-user-info">
+              <h4>أدمن النظام</h4>
+              <p>التحكم الكامل</p>
+            </div>
+            <div class="header-user-avatar">
+              <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&h=100&fit=crop&crop=face" alt="Admin avatar">
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Content -->
+    <div class="content-area page-content">
+      <!-- Hero -->
+      <section class="dashboard-hero">
+        <div class="hero-card">
+          <div class="hero-card-content">
+            <h2 class="hero-card-title">أهلاً بك، الأدمن</h2>
+            <p class="hero-card-description">نظام مايند بادي يعمل بكفاءة قصوى. تم تحليل 1,240 جلسة تدريبية بواسطة الذكاء الاصطناعي اليوم بنسبة دقة 98.4%.</p>
+            <div class="hero-card-stats">
+              <div class="hero-stat">
+                <p class="hero-stat-value">98%</p>
+                <p class="hero-stat-label">كفاءة النظام</p>
+              </div>
+              <div class="hero-stat">
+                <p class="hero-stat-value success">نشط</p>
+                <p class="hero-stat-label">حالة الخادم</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Stats Grid -->
+      <section class="dashboard-stats grid-4">
+        <div class="stat-card">
+          <div class="stat-card-header">
+            <div class="stat-card-icon"><span class="material-symbols-outlined">group</span></div>
+            <span class="stat-card-trend up"><span class="material-symbols-outlined">trending_up</span> +12%</span>
+          </div>
+          <div>
+            <p class="stat-card-label">المستخدمون</p>
+            <p class="stat-card-value">45,230</p>
+          </div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-card-header">
+            <div class="stat-card-icon" style="background: rgba(255,184,116,0.1); color: var(--color-tertiary);"><span class="material-symbols-outlined">payments</span></div>
+            <span class="stat-card-trend up"><span class="material-symbols-outlined">trending_up</span> +8.4%</span>
+          </div>
+          <div>
+            <p class="stat-card-label">الدخل الشهري</p>
+            <p class="stat-card-value">$124,500</p>
+          </div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-card-header">
+            <div class="stat-card-icon" style="background: var(--color-surface-bright); color: var(--color-secondary);"><span class="material-symbols-outlined">fitness_center</span></div>
+            <span class="stat-card-trend down" style="color: var(--color-danger);"><span class="material-symbols-outlined">trending_down</span> -2%</span>
+          </div>
+          <div>
+            <p class="stat-card-label">المدربون النشطون</p>
+            <p class="stat-card-value">1,120</p>
+          </div>
+        </div>
+        <div class="stat-card" style="position: relative; overflow: hidden;">
+          <div style="position: absolute; right: -16px; bottom: -16px; opacity: 0.1;">
+            <span class="material-symbols-outlined" style="font-size: 120px;">auto_awesome</span>
+          </div>
+          <div class="stat-card-header" style="position: relative; z-index: 1;">
+            <div class="stat-card-icon" style="background: rgba(255,122,0,0.1); color: var(--color-primary-container);"><span class="material-symbols-outlined">psychology</span></div>
+            <span class="stat-card-trend up"><span class="material-symbols-outlined">done_all</span> مثالي</span>
+          </div>
+          <div style="position: relative; z-index: 1;">
+            <p class="stat-card-label">دقة الذكاء الاصطناعي</p>
+            <p class="stat-card-value">99.2%</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Main Section -->
+      <section class="dashboard-main grid-2-1">
+        <!-- Chart -->
+        <div class="card-premium" style="padding: var(--spacing-xl); height: 450px; display: flex; flex-direction: column;">
+          <div class="chart-header">
+            <div class="chart-title">
+              <h3>نشاط المستخدمين</h3>
+              <p>معدل النمو الأسبوعي المتوقع</p>
+            </div>
+            <div class="chart-controls">
+              <button class="chart-control-btn">أسبوعي</button>
+              <button class="chart-control-btn active">شهري</button>
+            </div>
+          </div>
+          <div class="bar-chart" style="flex: 1;">
+            <div class="bar-chart-grid">
+              <div class="bar-chart-grid-line"></div>
+              <div class="bar-chart-grid-line"></div>
+              <div class="bar-chart-grid-line"></div>
+              <div class="bar-chart-grid-line"></div>
+            </div>
+            <div class="bar-chart-item" style="height: 40%;">
+              <div class="bar-chart-bar-bg" style="height: 100%;">
+                <div class="bar-chart-bar" style="height: 60%;"></div>
+              </div>
+              <span class="bar-chart-tooltip">60%</span>
+              <span class="bar-chart-label">يناير</span>
+            </div>
+            <div class="bar-chart-item" style="height: 55%;">
+              <div class="bar-chart-bar-bg" style="height: 100%;">
+                <div class="bar-chart-bar" style="height: 70%;"></div>
+              </div>
+              <span class="bar-chart-tooltip">70%</span>
+              <span class="bar-chart-label">فبراير</span>
+            </div>
+            <div class="bar-chart-item" style="height: 75%;">
+              <div class="bar-chart-bar-bg" style="height: 100%;">
+                <div class="bar-chart-bar" style="height: 85%;"></div>
+              </div>
+              <span class="bar-chart-tooltip">85%</span>
+              <span class="bar-chart-label">مارس</span>
+            </div>
+            <div class="bar-chart-item" style="height: 65%;">
+              <div class="bar-chart-bar-bg" style="height: 100%;">
+                <div class="bar-chart-bar" style="height: 75%;"></div>
+              </div>
+              <span class="bar-chart-tooltip">75%</span>
+              <span class="bar-chart-label">أبريل</span>
+            </div>
+            <div class="bar-chart-item" style="height: 85%;">
+              <div class="bar-chart-bar-bg" style="height: 100%;">
+                <div class="bar-chart-bar" style="height: 95%;"></div>
+              </div>
+              <span class="bar-chart-tooltip">95%</span>
+              <span class="bar-chart-label">مايو</span>
+            </div>
+            <div class="bar-chart-item" style="height: 95%;">
+              <div class="bar-chart-bar-bg" style="height: 100%;">
+                <div class="bar-chart-bar" style="height: 100%;"></div>
+              </div>
+              <span class="bar-chart-tooltip">100%</span>
+              <span class="bar-chart-label">يونيو</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- AI Insights -->
+        <div class="card-premium" style="padding: var(--spacing-xl); display: flex; flex-direction: column;">
+          <div style="display: flex; align-items: center; gap: var(--spacing-sm); margin-bottom: var(--spacing-xl);">
+            <span class="material-symbols-outlined" style="color: var(--color-primary);">auto_awesome</span>
+            <h3 class="text-headline-md text-white">رؤى الذكاء الاصطناعي</h3>
+          </div>
+          <div class="stack-md" style="overflow-y: auto; padding-left: var(--spacing-xs);">
+            <div class="insight-card border-primary">
+              <p class="insight-card-label">النمو الصحي</p>
+              <p class="insight-card-text">لاحظنا زيادة بنسبة 15% في الجلسات المسائية. نوصي بتحفيز المدربين لهذا الوقت.</p>
+              <div class="insight-card-meta">
+                <span class="glow-dot green"></span>
+                <span>تم التحديث منذ ساعتين</span>
+              </div>
+            </div>
+            <div class="insight-card border-tertiary">
+              <p class="insight-card-label">تنبيه النظام</p>
+              <p class="insight-card-text">استهلاك المعالج مرتفع قليلاً في منطقة الشرق الأوسط. جاري توجيه حركة المرور.</p>
+              <div class="insight-card-meta">
+                <span class="glow-dot orange"></span>
+                <span>جارٍ المعالجة</span>
+              </div>
+            </div>
+            <div class="insight-card border-secondary">
+              <p class="insight-card-label">سلوك المستخدم</p>
+              <p class="insight-card-text">المستخدمون يفضلون تمارين اليوجا المنزلية بنسبة 40% أكثر من تمارين الصالة.</p>
+              <div class="insight-card-meta">
+                <span class="glow-dot primary"></span>
+                <span>رؤية استراتيجية</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Bottom Section -->
+      <section class="dashboard-bottom grid-2">
+        <!-- Recent Activity -->
+        <div class="card-premium" style="padding: var(--spacing-lg);">
+          <div class="section-header">
+            <h3>آخر النشاطات</h3>
+            <a href="#" class="section-header-link">مشاهدة الكل</a>
+          </div>
+          <div class="stack-md">
+            <div class="activity-card">
+              <div style="display: flex; align-items: center; gap: var(--spacing-md);">
+                <div class="activity-card-avatar">
+                  <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&h=100&fit=crop&crop=face" alt="أحمد منصور">
+                </div>
+                <div class="activity-card-info">
+                  <h4>أحمد منصور</h4>
+                  <p>انضم كمدرب جديد - الرياض</p>
+                </div>
+              </div>
+              <span class="activity-card-time">منذ 5 دقائق</span>
+            </div>
+            <div class="activity-card">
+              <div style="display: flex; align-items: center; gap: var(--spacing-md);">
+                <div class="activity-card-avatar">
+                  <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&h=100&fit=crop&crop=face" alt="سارة خالد">
+                </div>
+                <div class="activity-card-info">
+                  <h4>سارة خالد</h4>
+                  <p>قامت بتحديث برنامج تدريبي</p>
+                </div>
+              </div>
+              <span class="activity-card-time">منذ 18 دقيقة</span>
+            </div>
+            <div class="activity-card">
+              <div style="display: flex; align-items: center; gap: var(--spacing-md);">
+                <div class="activity-card-icon"><span class="material-symbols-outlined">verified_user</span></div>
+                <div class="activity-card-info">
+                  <h4>تأكيد أمني</h4>
+                  <p>تم تسجيل دخول مسؤول جديد</p>
+                </div>
+              </div>
+              <span class="activity-card-time">منذ ساعة</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- System Alerts -->
+        <div class="card-premium" style="padding: var(--spacing-lg);">
+          <h3 class="text-headline-md text-white" style="margin-bottom: var(--spacing-lg);">تنبيهات النظام</h3>
+          <div class="stack-md">
+            <div class="alert-card error">
+              <span class="material-symbols-outlined">warning</span>
+              <div class="alert-card-content">
+                <h4>خطأ في مزامنة البيانات</h4>
+                <p>هناك تأخير في تحديث بيانات المشتركين الجدد في قاعدة بيانات دبي الرئيسية.</p>
+              </div>
+            </div>
+            <div class="alert-card info">
+              <span class="material-symbols-outlined">info</span>
+              <div class="alert-card-content">
+                <h4>تحديث النسخة القادم</h4>
+                <p>سيتم إيقاف النظام للصيانة الدورية يوم الأحد القادم في تمام الساعة 02:00 صباحاً.</p>
+              </div>
+            </div>
+            <div class="grid-2" style="margin-top: var(--spacing-md);">
+              <div class="metric-card">
+                <p class="metric-card-label">زمن الاستجابة</p>
+                <p class="metric-card-value success">24ms</p>
+              </div>
+              <div class="metric-card">
+                <p class="metric-card-label">مساحة التخزين</p>
+                <p class="metric-card-value">62%</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <script src="../assets/js/core/utils.js"></script>
+  <script src="../assets/js/core/app.js"></script>
+  <script src="../assets/js/components/sidebar.js"></script>
+  <script src="../assets/js/components/navbar.js"></script>
+  <script src="../assets/js/components/charts.js"></script>
+</body>
+</html>

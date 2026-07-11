@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html class="dark" dir="rtl" lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>مايند بادي | رؤى الذكاء الاصطناعي</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap">
+  <link rel="stylesheet" href="../assets/css/main.css">
+  <link rel="stylesheet" href="../assets/css/pages/ai-insights.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">تخطي إلى المحتوى الرئيسي</a>
+
+  <!-- Sidebar -->
+  <aside class="sidebar" role="navigation" aria-label="Sidebar navigation">
+    <div class="sidebar-brand">
+      <div class="sidebar-brand-logo">
+        <span class="material-symbols-outlined">psychology</span>
+      </div>
+      <div class="sidebar-brand-text">
+        <h1>مايند بادي</h1>
+        <p>نظام الإدارة الذكي</p>
+      </div>
+    </div>
+    <nav class="sidebar-nav">
+      <a href="dashboard.html" class="sidebar-nav-item">
+        <span class="material-symbols-outlined">dashboard</span>
+        <span>نظرة عامة</span>
+      </a>
+      <a href="users.html" class="sidebar-nav-item">
+        <span class="material-symbols-outlined">group</span>
+        <span>المستخدمون</span>
+      </a>
+      <a href="ai-insights.html" class="sidebar-nav-item active">
+        <span class="material-symbols-outlined filled">psychology</span>
+        <span>رؤى الذكاء الاصطناعي</span>
+      </a>
+      <a href="#" class="sidebar-nav-item">
+        <span class="material-symbols-outlined">fitness_center</span>
+        <span>المدربون</span>
+      </a>
+      <a href="analytics.html" class="sidebar-nav-item">
+        <span class="material-symbols-outlined">analytics</span>
+        <span>التقارير</span>
+      </a>
+      <a href="settings.html" class="sidebar-nav-item">
+        <span class="material-symbols-outlined">settings</span>
+        <span>الإعدادات</span>
+      </a>
+    </nav>
+    <div class="sidebar-footer">
+      <button class="sidebar-add-btn">
+        <span class="material-symbols-outlined">add_circle</span>
+        <span>إضافة جديد</span>
+      </button>
+      <div class="sidebar-user">
+        <div class="sidebar-user-avatar">
+          <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&h=100&fit=crop&crop=face" alt="أحمد العلي">
+        </div>
+        <div class="sidebar-user-info">
+          <h4>أحمد العلي</h4>
+          <p>مدير النظام</p>
+        </div>
+        <span class="sidebar-user-logout material-symbols-outlined">logout</span>
+      </div>
+    </div>
+  </aside>
+
+  <div class="sidebar-overlay"></div>
+  <button class="sidebar-toggle" aria-label="Toggle sidebar">
+    <span class="material-symbols-outlined">menu</span>
+  </button>
+
+  <!-- Main Content -->
+  <main id="main-content" class="main-content">
+    <!-- Header -->
+    <header class="header">
+      <div class="header-inner">
+        <div class="header-left">
+          <h2 class="header-title">محرك الرؤى</h2>
+          <nav class="header-nav" aria-label="Main navigation">
+            <a href="dashboard.html" class="header-nav-link active">لوحة التحكم</a>
+            <a href="#" class="header-nav-link">الإحصائيات المتقدمة</a>
+          </nav>
+        </div>
+        <div class="header-right">
+          <div class="header-search" style="display: none;">
+            <span class="material-symbols-outlined header-search-icon">search</span>
+            <input type="text" placeholder="بحث في البيانات..." aria-label="Search">
+          </div>
+          <div class="header-actions">
+            <button class="header-action-btn" aria-label="Notifications">
+              <span class="material-symbols-outlined">notifications</span>
+              <span class="header-action-badge"></span>
+            </button>
+            <button class="header-action-btn" aria-label="Help">
+              <span class="material-symbols-outlined">help_outline</span>
+            </button>
+          </div>
+          <button class="btn btn-primary btn-sm">إجراء سريع</button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Content -->
+    <div class="content-area page-content">
+      <!-- Hero -->
+      <section class="ai-hero">
+        <div class="hero-card" style="background: linear-gradient(180deg, #1A1A1A 0%, #0D0D0D 100%);">
+          <div class="hero-card-content" style="max-width: 100%;">
+            <div style="display: flex; align-items: center; gap: var(--spacing-sm); margin-bottom: var(--spacing-md);">
+              <span style="padding: 2px 12px; background: rgba(255,122,0,0.1); color: var(--color-primary); font-size: var(--font-size-label-md); font-weight: var(--font-weight-bold); border-radius: var(--radius-full); border: 1px solid rgba(255,122,0,0.2); text-transform: uppercase; letter-spacing: var(--letter-spacing-label-md);">AI Live Node</span>
+              <span style="display: flex; align-items: center; gap: 4px; color: var(--color-success); font-size: var(--font-size-label-md); font-weight: var(--font-weight-bold);">
+                <span class="glow-dot green" style="width: 6px; height: 6px;"></span>
+                النظام يعمل بكفاءة
+              </span>
+            </div>
+            <h1 class="gradient-text" style="font-size: var(--font-size-display-lg); font-weight: var(--font-weight-bold); line-height: var(--line-height-display-lg); margin-bottom: var(--spacing-md);">محرك رؤى الذكاء الاصطناعي</h1>
+            <p class="hero-card-description">مرحباً بك في وحدة التحكم المركزية. نقوم الآن بتحليل 1.2 مليون نقطة بيانات في الثانية لتقديم تنبؤات دقيقة حول سلوك المشتركين وأداء المرافق.</p>
+          </div>
+          <div style="display: flex; gap: var(--spacing-md);">
+            <div class="card-premium" style="padding: var(--spacing-lg); text-align: center; min-width: 160px; border-color: rgba(255,122,0,0.2); background: rgba(255,122,0,0.05);">
+              <p style="font-size: var(--font-size-label-md); color: var(--color-primary); text-transform: uppercase; letter-spacing: var(--letter-spacing-label-md); margin-bottom: var(--spacing-xs);">صحة النموذج</p>
+              <p style="font-size: var(--font-size-display-lg); font-weight: var(--font-weight-bold); color: #ffffff;">98%</p>
+            </div>
+            <div class="card-premium" style="padding: var(--spacing-lg); text-align: center; min-width: 160px;">
+              <p style="font-size: var(--font-size-label-md); color: var(--color-on-surface-variant); text-transform: uppercase; letter-spacing: var(--letter-spacing-label-md); margin-bottom: var(--spacing-xs);">نشاط الخادم</p>
+              <p style="font-size: var(--font-size-display-lg); font-weight: var(--font-weight-bold); color: #ffffff;">1.2<span style="font-size: var(--font-size-body-lg); font-weight: var(--font-weight-regular);">ms</span></p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Stats Grid -->
+      <section class="ai-stats grid-3">
+        <div class="card-premium" style="padding: var(--spacing-xl); position: relative; overflow: hidden;">
+          <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: var(--spacing-lg);">
+            <div>
+              <h3 class="text-headline-md text-white" style="margin-bottom: var(--spacing-xs);">التحليلات التنبؤية</h3>
+              <p style="font-size: var(--font-size-body-sm); color: var(--color-on-surface-variant);">توقعات النمو للربع القادم</p>
+            </div>
+            <span class="material-symbols-outlined" style="color: var(--color-primary); font-size: 32px;">trending_up</span>
+          </div>
+          <div style="display: flex; align-items: flex-end; gap: var(--spacing-sm); margin-bottom: var(--spacing-md);">
+            <span style="font-size: 36px; font-weight: var(--font-weight-bold); color: #ffffff;">+24.5%</span>
+            <span style="color: var(--color-success); font-size: var(--font-size-body-sm); font-weight: var(--font-weight-bold); display: flex; align-items: center; margin-bottom: 4px;">
+              <span class="material-symbols-outlined" style="font-size: 16px;">north_east</span> 12%
+            </span>
+          </div>
+          <div class="progress-bar">
+            <div class="progress-bar-fill" style="width: 75%;"></div>
+          </div>
+        </div>
+
+        <div class="card-premium" style="padding: var(--spacing-xl); position: relative; overflow: hidden;">
+          <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: var(--spacing-lg);">
+            <div>
+              <h3 class="text-headline-md text-white" style="margin-bottom: var(--spacing-xs);">مؤشر التخصيص</h3>
+              <p style="font-size: var(--font-size-body-sm); color: var(--color-on-surface-variant);">دقة استهداف العروض للمشتركين</p>
+            </div>
+            <span class="material-symbols-outlined" style="color: var(--color-primary); font-size: 32px;">target</span>
+          </div>
+          <div style="display: flex; align-items: flex-end; gap: var(--spacing-sm); margin-bottom: var(--spacing-md);">
+            <span style="font-size: 36px; font-weight: var(--font-weight-bold); color: #ffffff;">8.9<span style="font-size: var(--font-size-body-lg); font-weight: var(--font-weight-regular); color: var(--color-on-surface-variant);">/10</span></span>
+            <span style="color: var(--color-success); font-size: var(--font-size-body-sm); font-weight: var(--font-weight-bold); display: flex; align-items: center; margin-bottom: 4px;">
+              <span class="material-symbols-outlined" style="font-size: 16px;">north_east</span> 0.4
+            </span>
+          </div>
+          <div style="display: flex; gap: 4px;">
+            <div style="height: 4px; flex: 1; background: var(--color-primary-container); border-radius: var(--radius-full);"></div>
+            <div style="height: 4px; flex: 1; background: var(--color-primary-container); border-radius: var(--radius-full);"></div>
+            <div style="height: 4px; flex: 1; background: var(--color-primary-container); border-radius: var(--radius-full);"></div>
+            <div style="height: 4px; flex: 1; background: var(--color-primary-container); border-radius: var(--radius-full);"></div>
+            <div style="height: 4px; flex: 1; background: rgba(255,255,255,0.1); border-radius: var(--radius-full);"></div>
+          </div>
+        </div>
+
+        <div class="card-premium" style="padding: var(--spacing-xl); position: relative; overflow: hidden; border-color: rgba(239,68,68,0.2); background: rgba(239,68,68,0.05);">
+          <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: var(--spacing-lg);">
+            <div>
+              <h3 class="text-headline-md" style="color: var(--color-danger); margin-bottom: var(--spacing-xs);">اكتشاف الشذوذ</h3>
+              <p style="font-size: var(--font-size-body-sm); color: var(--color-on-surface-variant);">تنبيهات الأمان والعمليات</p>
+            </div>
+            <span class="material-symbols-outlined" style="color: var(--color-danger); font-size: 32px; animation: pulse 2s infinite;">warning</span>
+          </div>
+          <div style="display: flex; align-items: flex-end; gap: var(--spacing-sm); margin-bottom: var(--spacing-md);">
+            <span style="font-size: 36px; font-weight: var(--font-weight-bold); color: var(--color-danger);">03</span>
+            <p style="font-size: var(--font-size-body-sm); color: var(--color-on-surface-variant); margin-bottom: 4px;">تنبيهات نشطة تتطلب التدخل</p>
+          </div>
+          <button class="btn btn-danger btn-block" style="background: rgba(239,68,68,0.1); color: var(--color-danger); border: 1px solid rgba(239,68,68,0.2);">
+            مراجعة التنبيهات الآن
+          </button>
+        </div>
+      </section>
+
+      <!-- Visualization -->
+      <section class="ai-visualization grid-2-1">
+        <div class="card-premium" style="padding: var(--spacing-xl);">
+          <div class="chart-header">
+            <div class="chart-title">
+              <h3>دقة النموذج عبر قطاعات المستخدمين</h3>
+              <p>مقارنة أداء الذكاء الاصطناعي بناءً على النشاط والعمر والموقع</p>
+            </div>
+            <div class="chart-controls">
+              <button class="chart-control-btn active">أسبوعي</button>
+              <button class="chart-control-btn">شهري</button>
+            </div>
+          </div>
+          <div class="heatmap-chart" style="height: 256px;">
+            <div class="heatmap-item" style="height: 30%;">
+              <div class="heatmap-bar" style="height: 100%;">
+                <div class="heatmap-bar-fill low" style="height: 100%;"></div>
+              </div>
+              <span class="heatmap-tooltip">88%</span>
+              <span class="heatmap-label">المبتدئين</span>
+            </div>
+            <div class="heatmap-item" style="height: 50%;">
+              <div class="heatmap-bar" style="height: 100%;">
+                <div class="heatmap-bar-fill low" style="height: 100%;"></div>
+              </div>
+              <span class="heatmap-tooltip">92%</span>
+              <span class="heatmap-label">المحترفين</span>
+            </div>
+            <div class="heatmap-item active" style="height: 70%;">
+              <div class="heatmap-bar" style="height: 100%;">
+                <div class="heatmap-bar-fill high" style="height: 100%;"></div>
+              </div>
+              <span class="heatmap-tooltip">96%</span>
+              <span class="heatmap-label">النخبة</span>
+            </div>
+            <div class="heatmap-item" style="height: 40%;">
+              <div class="heatmap-bar" style="height: 100%;">
+                <div class="heatmap-bar-fill low" style="height: 100%;"></div>
+              </div>
+              <span class="heatmap-tooltip">85%</span>
+              <span class="heatmap-label">الشركات</span>
+            </div>
+            <div class="heatmap-item" style="height: 60%;">
+              <div class="heatmap-bar" style="height: 100%;">
+                <div class="heatmap-bar-fill low" style="height: 100%;"></div>
+              </div>
+              <span class="heatmap-tooltip">94%</span>
+              <span class="heatmap-label">الرياضيين</span>
+            </div>
+            <div class="heatmap-item" style="height: 35%;">
+              <div class="heatmap-bar" style="height: 100%;">
+                <div class="heatmap-bar-fill low" style="height: 100%;"></div>
+              </div>
+              <span class="heatmap-tooltip">87%</span>
+              <span class="heatmap-label">كبار السن</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Decision Log -->
+        <div class="card-premium" style="display: flex; flex-direction: column; overflow: hidden;">
+          <div style="padding: var(--spacing-lg); border-bottom: var(--border-subtle); display: flex; justify-content: space-between; align-items: center;">
+            <h3 class="text-headline-md text-white">سجل القرارات</h3>
+            <a href="#" class="section-header-link">عرض الكل</a>
+          </div>
+          <div style="padding: var(--spacing-sm); flex: 1; overflow-y: auto; display: flex; flex-direction: column; gap: var(--spacing-xs);">
+            <div style="padding: var(--spacing-md); border-radius: var(--radius-xl); background: rgba(255,255,255,0.03); border: var(--border-subtle); display: flex; gap: var(--spacing-md); align-items: flex-start; transition: all var(--transition-base); cursor: pointer;">
+              <div style="width: 32px; height: 32px; border-radius: 50%; background: rgba(34,197,94,0.1); display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+                <span class="material-symbols-outlined" style="color: var(--color-success); font-size: 18px;">check_circle</span>
+              </div>
+              <div>
+                <p style="font-size: var(--font-size-body-sm); font-weight: var(--font-weight-bold); color: #ffffff; margin-bottom: 2px;">تحسين التسعير الديناميكي</p>
+                <p style="font-size: var(--font-size-label-md); color: var(--color-on-surface-variant); margin-bottom: var(--spacing-xs);">تم تعديل أسعار باقة "بريميوم" بناءً على الطلب المتزايد.</p>
+                <span style="font-size: var(--font-size-label-sm); color: rgba(255,255,255,0.4); text-transform: uppercase;">منذ 10 دقائق • AI-CORE-V2</span>
+              </div>
+            </div>
+            <div style="padding: var(--spacing-md); border-radius: var(--radius-xl); background: rgba(255,255,255,0.03); border: var(--border-subtle); display: flex; gap: var(--spacing-md); align-items: flex-start; transition: all var(--transition-base); cursor: pointer;">
+              <div style="width: 32px; height: 32px; border-radius: 50%; background: rgba(255,122,0,0.1); display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+                <span class="material-symbols-outlined" style="color: var(--color-primary); font-size: 18px;">bolt</span>
+              </div>
+              <div>
+                <p style="font-size: var(--font-size-body-sm); font-weight: var(--font-weight-bold); color: #ffffff; margin-bottom: 2px;">إعادة توزيع حمل الخوادم</p>
+                <p style="font-size: var(--font-size-label-md); color: var(--color-on-surface-variant); margin-bottom: var(--spacing-xs);">تحويل حركة البيانات لمنع بطء النظام في منطقة الرياض.</p>
+                <span style="font-size: var(--font-size-label-sm); color: rgba(255,255,255,0.4); text-transform: uppercase;">منذ 24 دقيقة • BALANCE_AI</span>
+              </div>
+            </div>
+            <div style="padding: var(--spacing-md); border-radius: var(--radius-xl); background: rgba(255,255,255,0.03); border: var(--border-subtle); display: flex; gap: var(--spacing-md); align-items: flex-start; transition: all var(--transition-base); cursor: pointer;">
+              <div style="width: 32px; height: 32px; border-radius: 50%; background: rgba(239,68,68,0.1); display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+                <span class="material-symbols-outlined" style="color: var(--color-danger); font-size: 18px;">security</span>
+              </div>
+              <div>
+                <p style="font-size: var(--font-size-body-sm); font-weight: var(--font-weight-bold); color: #ffffff; margin-bottom: 2px;">حظر محاولة وصول مشبوهة</p>
+                <p style="font-size: var(--font-size-label-md); color: var(--color-on-surface-variant); margin-bottom: var(--spacing-xs);">كشف هجوم بوت على واجهة برمجة التطبيقات.</p>
+                <span style="font-size: var(--font-size-label-sm); color: rgba(255,255,255,0.4); text-transform: uppercase;">منذ ساعة • SENTINEL_X</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- AI Models Table -->
+      <section class="ai-table">
+        <div class="card-premium" style="overflow: hidden;">
+          <div style="padding: var(--spacing-lg); border-bottom: var(--border-subtle); display: flex; flex-direction: column; gap: var(--spacing-md);">
+            <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: var(--spacing-md);">
+              <div>
+                <h3 class="text-headline-md text-white" style="margin-bottom: var(--spacing-xs);">أداء نماذج الذكاء الاصطناعي المتخصصة</h3>
+                <p style="font-size: var(--font-size-body-sm); color: var(--color-on-surface-variant);">تفصيل كامل لمقاييس الدقة ووقت الاستجابة</p>
+              </div>
+              <div style="display: flex; gap: var(--spacing-sm);">
+                <button class="btn btn-secondary btn-sm">
+                  <span class="material-symbols-outlined">filter_list</span>
+                  <span>تصفية</span>
+                </button>
+                <button class="btn btn-outline btn-sm">
+                  <span class="material-symbols-outlined">download</span>
+                  <span>تصدير التقرير</span>
+                </button>
+              </div>
+            </div>
+          </div>
+          <div style="overflow-x: auto;">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>اسم النموذج</th>
+                  <th>معدل الدقة</th>
+                  <th>وقت الاستجابة</th>
+                  <th>استهلاك الموارد</th>
+                  <th>الحالة</th>
+                  <th>الإجراء</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>
+                    <div class="table-user-cell">
+                      <div style="width: 32px; height: 32px; border-radius: var(--radius-md); background: rgba(255,122,0,0.1); display: flex; align-items: center; justify-content: center; color: var(--color-primary);">
+                        <span class="material-symbols-outlined" style="font-size: 16px;">auto_graph</span>
+                      </div>
+                      <span style="font-weight: var(--font-weight-bold);">توقع التوقف (Churn Predictor)</span>
+                    </div>
+                  </td>
+                  <td>94.2%</td>
+                  <td>45ms</td>
+                  <td>
+                    <div class="mini-progress">
+                      <div class="mini-progress-bar"><div class="mini-progress-bar-fill" style="width: 32%;"></div></div>
+                      <span class="mini-progress-value">32%</span>
+                    </div>
+                  </td>
+                  <td><span class="status-badge stable">مستقر</span></td>
+                  <td>
+                    <button class="table-action-btn"><span class="material-symbols-outlined">more_horiz</span></button>
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    <div class="table-user-cell">
+                      <div style="width: 32px; height: 32px; border-radius: var(--radius-md); background: rgba(255,122,0,0.1); display: flex; align-items: center; justify-content: center; color: var(--color-primary);">
+                        <span class="material-symbols-outlined" style="font-size: 16px;">chat_bubble</span>
+                      </div>
+                      <span style="font-weight: var(--font-weight-bold);">محلل المشاعر (Sentiment NLP)</span>
+                    </div>
+                  </td>
+                  <td>89.7%</td>
+                  <td>120ms</td>
+                  <td>
+                    <div class="mini-progress">
+                      <div class="mini-progress-bar"><div class="mini-progress-bar-fill" style="width: 68%;"></div></div>
+                      <span class="mini-progress-value">68%</span>
+                    </div>
+                  </td>
+                  <td><span class="status-badge processing">معالجة</span></td>
+                  <td>
+                    <button class="table-action-btn"><span class="material-symbols-outlined">more_horiz</span></button>
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    <div class="table-user-cell">
+                      <div style="width: 32px; height: 32px; border-radius: var(--radius-md); background: rgba(255,122,0,0.1); display: flex; align-items: center; justify-content: center; color: var(--color-primary);">
+                        <span class="material-symbols-outlined" style="font-size: 16px;">fitness_center</span>
+                      </div>
+                      <span style="font-weight: var(--font-weight-bold);">منشئ التمارين (Workout Gen)</span>
+                    </div>
+                  </td>
+                  <td>97.5%</td>
+                  <td>210ms</td>
+                  <td>
+                    <div class="mini-progress">
+                      <div class="mini-progress-bar"><div class="mini-progress-bar-fill" style="width: 85%;"></div></div>
+                      <span class="mini-progress-value">85%</span>
+                    </div>
+                  </td>
+                  <td><span class="status-badge stable">مستقر</span></td>
+                  <td>
+                    <button class="table-action-btn"><span class="material-symbols-outlined">more_horiz</span></button>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <script src="../assets/js/core/utils.js"></script>
+  <script src="../assets/js/core/app.js"></script>
+  <script src="../assets/js/components/sidebar.js"></script>
+  <script src="../assets/js/components/navbar.js"></script>
+  <script src="../assets/js/components/charts.js"></script>
+</body>
+</html>

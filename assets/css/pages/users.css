@@ -1,0 +1,12 @@
+/* ============================================
+   MIND BODY DASHBOARD - USERS PAGE
+   ============================================ */
+
+.users-filters {
+  margin-bottom: var(--spacing-xl);
+}
+
+.users-table-wrapper {
+  overflow-x: auto;
+  border-radius: var(--radius-xxl);
+}

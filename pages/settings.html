@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html class="dark" dir="rtl" lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>إعدادات النظام | مايند بادي</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap">
+  <link rel="stylesheet" href="../assets/css/main.css">
+  <link rel="stylesheet" href="../assets/css/pages/settings.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">تخطي إلى المحتوى الرئيسي</a>
+
+  <!-- Sidebar -->
+  <aside class="sidebar" role="navigation" aria-label="Sidebar navigation">
+    <div class="sidebar-brand">
+      <div class="sidebar-brand-logo">
+        <span class="material-symbols-outlined">psychology</span>
+      </div>
+      <div class="sidebar-brand-text">
+        <h1>مايند بادي</h1>
+        <p>نظام الإدارة الذكي</p>
+      </div>
+    </div>
+    <nav class="sidebar-nav">
+      <a href="dashboard.html" class="sidebar-nav-item">
+        <span class="material-symbols-outlined">dashboard</span>
+        <span>نظرة عامة</span>
+      </a>
+      <a href="users.html" class="sidebar-nav-item">
+        <span class="material-symbols-outlined">group</span>
+        <span>المستخدمون</span>
+      </a>
+      <a href="ai-insights.html" class="sidebar-nav-item">
+        <span class="material-symbols-outlined">psychology</span>
+        <span>رؤى الذكاء الاصطناعي</span>
+      </a>
+      <a href="#" class="sidebar-nav-item">
+        <span class="material-symbols-outlined">fitness_center</span>
+        <span>المدربون</span>
+      </a>
+      <a href="analytics.html" class="sidebar-nav-item">
+        <span class="material-symbols-outlined">analytics</span>
+        <span>التقارير</span>
+      </a>
+      <a href="settings.html" class="sidebar-nav-item active">
+        <span class="material-symbols-outlined filled">settings</span>
+        <span>الإعدادات</span>
+      </a>
+    </nav>
+    <div class="sidebar-footer">
+      <a href="#" class="sidebar-nav-item">
+        <span class="material-symbols-outlined">account_circle</span>
+        <span>الملف الشخصي</span>
+      </a>
+      <a href="login.html" class="sidebar-nav-item logout">
+        <span class="material-symbols-outlined">logout</span>
+        <span>تسجيل الخروج</span>
+      </a>
+    </div>
+  </aside>
+
+  <div class="sidebar-overlay"></div>
+  <button class="sidebar-toggle" aria-label="Toggle sidebar">
+    <span class="material-symbols-outlined">menu</span>
+  </button>
+
+  <!-- Main Content -->
+  <main id="main-content" class="main-content">
+    <!-- Header -->
+    <header class="header">
+      <div class="header-inner">
+        <div class="header-left">
+          <div class="header-search">
+            <span class="material-symbols-outlined header-search-icon">search</span>
+            <input type="text" placeholder="بحث في الإعدادات..." aria-label="Search settings">
+          </div>
+          <nav class="header-nav" aria-label="Main navigation">
+            <a href="dashboard.html" class="header-nav-link">لوحة التحكم</a>
+            <a href="analytics.html" class="header-nav-link">الإحصائيات</a>
+          </nav>
+        </div>
+        <div class="header-right">
+          <div class="header-actions">
+            <button class="header-action-btn" aria-label="Notifications">
+              <span class="material-symbols-outlined">notifications</span>
+              <span class="header-action-badge"></span>
+            </button>
+            <button class="header-action-btn" aria-label="Help">
+              <span class="material-symbols-outlined">help_outline</span>
+            </button>
+          </div>
+          <div class="header-user">
+            <div class="header-user-info">
+              <h4>أحمد المدير</h4>
+              <p>مدير النظام الأعلى</p>
+            </div>
+            <div class="header-user-avatar">
+              <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&h=100&fit=crop&crop=face" alt="Admin avatar">
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Content -->
+    <div class="content-area page-content" style="max-width: 1200px;">
+      <!-- Page Header -->
+      <div class="flex-row-between" style="margin-bottom: var(--spacing-xl);">
+        <div class="page-header" style="margin-bottom: 0;">
+          <h2>إعدادات النظام</h2>
+          <p>تحكم في التكوينات العالمية، والأمان، وتكاملات الجهات الخارجية.</p>
+        </div>
+        <button class="btn btn-primary">
+          <span class="material-symbols-outlined">save</span>
+          <span>حفظ التغييرات</span>
+        </button>
+      </div>
+
+      <!-- Settings Grid -->
+      <div class="settings-grid">
+        <!-- Left Column -->
+        <div class="settings-section">
+          <!-- Global Configuration -->
+          <div class="settings-panel">
+            <div class="settings-panel-header">
+              <span class="material-symbols-outlined">settings_applications</span>
+              <h3>التكوين العام</h3>
+            </div>
+            <div class="stack-md">
+              <div class="form-row">
+                <div class="form-group" style="margin-bottom: 0;">
+                  <label class="form-label">اسم التطبيق</label>
+                  <input type="text" class="form-input" value="مايند بادي">
+                </div>
+                <div class="form-group" style="margin-bottom: 0;">
+                  <label class="form-label">البريد الإلكتروني للنظام</label>
+                  <input type="email" class="form-input" value="admin@mindbody.io">
+                </div>
+              </div>
+              <div class="settings-toggle-row">
+                <div class="settings-toggle-info">
+                  <h4>وضع الصيانة</h4>
+                  <p>تعطيل وصول المستخدمين مؤقتاً أثناء التحديثات</p>
+                </div>
+                <label class="toggle-switch">
+                  <input type="checkbox">
+                  <span class="toggle-switch-track"><span class="toggle-switch-thumb"></span></span>
+                </label>
+              </div>
+            </div>
+          </div>
+
+          <!-- Brand Customization -->
+          <div class="settings-panel">
+            <div class="settings-panel-header">
+              <span class="material-symbols-outlined">palette</span>
+              <h3>تخصيص الهوية</h3>
+            </div>
+            <div class="settings-color-row">
+              <div class="settings-color-item">
+                <p>اللون الأساسي</p>
+                <div class="settings-color-preview">
+                  <div class="settings-color-swatch" style="background: #FF7A00;"></div>
+                  <span class="settings-color-code">#FF7A00</span>
+                </div>
+              </div>
+              <div class="settings-color-item">
+                <p>لون الخلفية</p>
+                <div class="settings-color-preview">
+                  <div class="settings-color-swatch" style="background: #131313;"></div>
+                  <span class="settings-color-code">#131313</span>
+                </div>
+              </div>
+              <div class="settings-color-item">
+                <p>نصف القطر</p>
+                <select class="form-select">
+                  <option>20px (Premium)</option>
+                  <option>10px (Sharp)</option>
+                  <option>Round</option>
+                </select>
+              </div>
+            </div>
+            <div class="file-upload">
+              <span class="material-symbols-outlined">cloud_upload</span>
+              <h4>تغيير شعار النظام</h4>
+              <p>PNG, SVG بحد أقصى 5 ميجابايت</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Column -->
+        <div class="settings-section">
+          <!-- API Integration -->
+          <div class="settings-panel">
+            <div class="settings-panel-header">
+              <span class="material-symbols-outlined">hub</span>
+              <h3>تكاملات API</h3>
+            </div>
+            <div class="stack-md">
+              <div class="settings-api-row">
+                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: var(--spacing-xs);">
+                  <label class="form-label" style="margin: 0;">Stripe Secret Key</label>
+                  <span class="settings-api-status">متصل</span>
+                </div>
+                <div class="form-input-wrapper">
+                  <input type="password" class="form-input" value="sk_test_51Mz9VlSG9U5K..." style="font-family: monospace; font-size: var(--font-size-label-md);">
+                  <button class="form-input-icon-btn" aria-label="Toggle visibility">
+                    <span class="material-symbols-outlined">visibility</span>
+                  </button>
+                </div>
+              </div>
+              <div class="settings-api-row">
+                <label class="form-label">OpenAI API Key</label>
+                <input type="password" class="form-input" placeholder="أدخل مفتاح الـ API للذكاء الاصطناعي" style="font-family: monospace; font-size: var(--font-size-label-md);">
+              </div>
+              <div class="settings-api-row">
+                <label class="form-label">Firebase Config JSON</label>
+                <textarea class="form-textarea" rows="4" placeholder='{ "apiKey": "...", ... }' style="font-family: monospace; font-size: var(--font-size-label-md);"></textarea>
+              </div>
+            </div>
+          </div>
+
+          <!-- Security -->
+          <div class="settings-panel" style="position: relative; overflow: hidden;">
+            <div style="position: absolute; top: -96px; right: -96px; width: 192px; height: 192px; background: rgba(255,122,0,0.05); filter: blur(80px); border-radius: 50%;"></div>
+            <div class="settings-panel-header" style="position: relative; z-index: 1;">
+              <span class="material-symbols-outlined">security</span>
+              <h3>الأمان والمصادقة</h3>
+            </div>
+            <div class="stack-md" style="position: relative; z-index: 1;">
+              <div class="settings-security-item">
+                <div class="settings-security-icon">
+                  <span class="material-symbols-outlined filled">vibration</span>
+                </div>
+                <div class="settings-security-info">
+                  <h4>المصادقة الثنائية (2FA)</h4>
+                  <p>فرض المصادقة لجميع المشرفين</p>
+                </div>
+                <label class="toggle-switch">
+                  <input type="checkbox" checked>
+                  <span class="toggle-switch-track"><span class="toggle-switch-thumb"></span></span>
+                </label>
+              </div>
+              <div class="settings-logs">
+                <div class="settings-logs-header">
+                  <h4>سجلات الوصول الأخيرة</h4>
+                  <a href="#" class="section-header-link">عرض الكل</a>
+                </div>
+                <div class="stack-sm">
+                  <div class="settings-log-item success">
+                    <span>دخول ناجح من 192.168.1.1</span>
+                    <span class="settings-log-time">منذ دقيقتين</span>
+                  </div>
+                  <div class="settings-log-item error">
+                    <span>محاولة دخول فاشلة من لندن</span>
+                    <span class="settings-log-time">منذ ساعة</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script src="../assets/js/core/utils.js"></script>
+  <script src="../assets/js/core/app.js"></script>
+  <script src="../assets/js/components/sidebar.js"></script>
+  <script src="../assets/js/components/navbar.js"></script>
+</body>
+</html>

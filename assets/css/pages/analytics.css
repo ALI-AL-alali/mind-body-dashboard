@@ -1,0 +1,23 @@
+/* ============================================
+   MIND BODY DASHBOARD - ANALYTICS PAGE
+   ============================================ */
+
+.analytics-hero {
+  margin-bottom: var(--spacing-lg);
+}
+
+.analytics-stats {
+  margin-bottom: var(--spacing-lg);
+}
+
+.analytics-visualization {
+  margin-bottom: var(--spacing-lg);
+}
+
+.analytics-hub {
+  margin-bottom: var(--spacing-lg);
+}
+
+.analytics-bottom {
+  margin-bottom: var(--spacing-lg);
+}

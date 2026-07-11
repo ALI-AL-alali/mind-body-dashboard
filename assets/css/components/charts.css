@@ -1,0 +1,318 @@
+/* ============================================
+   MIND BODY DASHBOARD - CHARTS
+   ============================================ */
+
+/* ============================================
+   CHART CONTAINER
+   ============================================ */
+.chart-container {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.chart-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--spacing-xl);
+}
+
+.chart-title h3 {
+  font-size: var(--font-size-headline-md);
+  font-weight: var(--font-weight-medium);
+  color: #ffffff;
+  margin-bottom: var(--spacing-xs);
+}
+
+.chart-title p {
+  font-size: var(--font-size-body-sm);
+  color: var(--color-on-surface-variant);
+}
+
+.chart-controls {
+  display: flex;
+  gap: var(--spacing-xs);
+  background-color: var(--color-surface-container);
+  padding: var(--spacing-xs);
+  border-radius: var(--radius-lg);
+}
+
+.chart-control-btn {
+  padding: var(--spacing-xs) var(--spacing-md);
+  border-radius: var(--radius-md);
+  font-size: var(--font-size-label-md);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-on-surface-variant);
+  background: none;
+  border: none;
+  cursor: pointer;
+  transition: all var(--transition-base);
+}
+
+.chart-control-btn:hover {
+  color: var(--color-on-surface);
+}
+
+.chart-control-btn.active {
+  background-color: var(--color-primary-container);
+  color: #ffffff;
+}
+
+/* ============================================
+   BAR CHART
+   ============================================ */
+.bar-chart {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: var(--spacing-sm);
+  height: 100%;
+  padding-bottom: var(--spacing-xl);
+  position: relative;
+}
+
+.bar-chart-grid {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  pointer-events: none;
+  padding-bottom: var(--spacing-xl);
+  opacity: 0.05;
+}
+
+.bar-chart-grid-line {
+  width: 100%;
+  border-top: 1px solid #ffffff;
+}
+
+.bar-chart-item {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  height: 100%;
+  position: relative;
+  cursor: pointer;
+}
+
+.bar-chart-bar-bg {
+  width: 100%;
+  background-color: rgba(255, 255, 255, 0.05);
+  border-radius: var(--radius-md) var(--radius-md) 0 0;
+  position: relative;
+  transition: all var(--transition-base);
+}
+
+.bar-chart-bar {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: var(--gradient-primary);
+  border-radius: var(--radius-md) var(--radius-md) 0 0;
+  opacity: 0.8;
+  transition: all var(--transition-base);
+}
+
+.bar-chart-item:hover .bar-chart-bar-bg {
+  background-color: rgba(255, 255, 255, 0.08);
+}
+
+.bar-chart-item:hover .bar-chart-bar {
+  opacity: 1;
+}
+
+.bar-chart-tooltip {
+  position: absolute;
+  top: -40px;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: var(--color-surface);
+  padding: var(--spacing-xs) var(--spacing-sm);
+  border-radius: var(--radius-md);
+  border: var(--border-light);
+  font-size: var(--font-size-label-md);
+  color: var(--color-on-surface);
+  white-space: nowrap;
+  opacity: 0;
+  transition: opacity var(--transition-base);
+  pointer-events: none;
+  z-index: 10;
+}
+
+.bar-chart-item:hover .bar-chart-tooltip {
+  opacity: 1;
+}
+
+.bar-chart-label {
+  position: absolute;
+  bottom: -28px;
+  font-size: var(--font-size-label-md);
+  color: var(--color-on-surface-variant);
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+/* ============================================
+   HEATMAP CHART
+   ============================================ */
+.heatmap-chart {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: var(--spacing-sm);
+  height: 100%;
+  padding-bottom: var(--spacing-xl);
+}
+
+.heatmap-item {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  height: 100%;
+  position: relative;
+  cursor: pointer;
+  gap: var(--spacing-sm);
+}
+
+.heatmap-bar {
+  width: 100%;
+  background-color: rgba(255, 255, 255, 0.05);
+  border-radius: var(--radius-md) var(--radius-md) 0 0;
+  position: relative;
+  transition: all var(--transition-base);
+}
+
+.heatmap-bar-fill {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  border-radius: var(--radius-md) var(--radius-md) 0 0;
+  transition: all var(--transition-base);
+}
+
+.heatmap-bar-fill.low {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.heatmap-bar-fill.medium {
+  background-color: rgba(255, 122, 0, 0.2);
+  border: 1px solid rgba(255, 122, 0, 0.3);
+}
+
+.heatmap-bar-fill.high {
+  background-color: var(--color-primary-container);
+}
+
+.heatmap-item:hover .heatmap-bar-fill.low,
+.heatmap-item:hover .heatmap-bar-fill.medium {
+  background-color: var(--color-primary-container);
+}
+
+.heatmap-tooltip {
+  position: absolute;
+  top: -40px;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: var(--color-surface);
+  padding: var(--spacing-xs) var(--spacing-sm);
+  border-radius: var(--radius-md);
+  border: var(--border-light);
+  font-size: var(--font-size-label-md);
+  color: var(--color-on-surface);
+  white-space: nowrap;
+  opacity: 0;
+  transition: opacity var(--transition-base);
+  pointer-events: none;
+  z-index: 10;
+}
+
+.heatmap-item:hover .heatmap-tooltip {
+  opacity: 1;
+}
+
+.heatmap-item.active .heatmap-tooltip {
+  opacity: 1;
+  background-color: var(--color-primary-container);
+  color: var(--color-on-primary-container);
+  border-color: var(--color-primary-container);
+  box-shadow: var(--shadow-primary);
+}
+
+.heatmap-label {
+  font-size: var(--font-size-label-md);
+  color: var(--color-on-surface-variant);
+  font-weight: var(--font-weight-bold);
+  text-transform: uppercase;
+}
+
+.heatmap-item.active .heatmap-label {
+  color: var(--color-primary);
+}
+
+/* ============================================
+   PROGRESS BAR
+   ============================================ */
+.progress-bar {
+  width: 100%;
+  height: 8px;
+  background-color: rgba(255, 255, 255, 0.05);
+  border-radius: var(--radius-full);
+  overflow: hidden;
+}
+
+.progress-bar-fill {
+  height: 100%;
+  background: var(--gradient-primary);
+  border-radius: var(--radius-full);
+  transition: width var(--transition-slow);
+}
+
+.progress-bar-fill.success {
+  background: var(--color-success);
+}
+
+.progress-bar-fill.danger {
+  background: var(--color-danger);
+}
+
+.progress-bar-fill.info {
+  background: var(--color-info);
+}
+
+/* ============================================
+   MINI PROGRESS (For tables)
+   ============================================ */
+.mini-progress {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+}
+
+.mini-progress-bar {
+  width: 96px;
+  height: 6px;
+  background-color: rgba(255, 255, 255, 0.05);
+  border-radius: var(--radius-full);
+  overflow: hidden;
+}
+
+.mini-progress-bar-fill {
+  height: 100%;
+  background-color: var(--color-primary-container);
+  border-radius: var(--radius-full);
+  transition: width var(--transition-slow);
+}
+
+.mini-progress-value {
+  font-size: var(--font-size-label-md);
+  color: var(--color-on-surface-variant);
+  min-width: 32px;
+}

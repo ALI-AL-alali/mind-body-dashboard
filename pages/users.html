@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html class="dark" dir="rtl" lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mind Body | إدارة المستخدمين</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap">
+  <link rel="stylesheet" href="../assets/css/main.css">
+  <link rel="stylesheet" href="../assets/css/pages/users.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">تخطي إلى المحتوى الرئيسي</a>
+
+  <!-- Sidebar -->
+  <aside class="sidebar" role="navigation" aria-label="Sidebar navigation">
+    <div class="sidebar-brand">
+      <div class="sidebar-brand-logo">
+        <span class="material-symbols-outlined">psychology</span>
+      </div>
+      <div class="sidebar-brand-text">
+        <h1>مايند بادي</h1>
+        <p>نظام الإدارة الذكي</p>
+      </div>
+    </div>
+    <nav class="sidebar-nav">
+      <a href="dashboard.html" class="sidebar-nav-item">
+        <span class="material-symbols-outlined">dashboard</span>
+        <span>نظرة عامة</span>
+      </a>
+      <a href="users.html" class="sidebar-nav-item active">
+        <span class="material-symbols-outlined filled">group</span>
+        <span>المستخدمون</span>
+      </a>
+      <a href="ai-insights.html" class="sidebar-nav-item">
+        <span class="material-symbols-outlined">psychology</span>
+        <span>رؤى الذكاء الاصطناعي</span>
+      </a>
+      <a href="#" class="sidebar-nav-item">
+        <span class="material-symbols-outlined">fitness_center</span>
+        <span>المدربون</span>
+      </a>
+      <a href="analytics.html" class="sidebar-nav-item">
+        <span class="material-symbols-outlined">analytics</span>
+        <span>التقارير</span>
+      </a>
+      <a href="settings.html" class="sidebar-nav-item">
+        <span class="material-symbols-outlined">settings</span>
+        <span>الإعدادات</span>
+      </a>
+    </nav>
+    <div class="sidebar-footer">
+      <a href="#" class="sidebar-nav-item">
+        <span class="material-symbols-outlined">account_circle</span>
+        <span>الملف الشخصي</span>
+      </a>
+      <a href="login.html" class="sidebar-nav-item logout">
+        <span class="material-symbols-outlined">logout</span>
+        <span>تسجيل الخروج</span>
+      </a>
+    </div>
+  </aside>
+
+  <div class="sidebar-overlay"></div>
+  <button class="sidebar-toggle" aria-label="Toggle sidebar">
+    <span class="material-symbols-outlined">menu</span>
+  </button>
+
+  <!-- Main Content -->
+  <main id="main-content" class="main-content">
+    <!-- Header -->
+    <header class="header">
+      <div class="header-inner">
+        <div class="header-left">
+          <h2 class="header-title">إدارة المستخدمين</h2>
+          <nav class="header-breadcrumb" aria-label="Breadcrumb">
+            <a href="dashboard.html">لوحة التحكم</a>
+            <span class="header-breadcrumb-separator">/</span>
+            <a href="users.html" class="active">إدارة المستخدمين</a>
+          </nav>
+        </div>
+        <div class="header-right">
+          <div class="header-actions">
+            <button class="header-action-btn" aria-label="Help">
+              <span class="material-symbols-outlined">help_outline</span>
+            </button>
+            <button class="header-action-btn" aria-label="Notifications">
+              <span class="material-symbols-outlined">notifications</span>
+              <span class="header-action-badge"></span>
+            </button>
+          </div>
+          <div class="header-user">
+            <div class="header-user-info">
+              <h4>أدمن النظام</h4>
+              <p>التحكم الكامل</p>
+            </div>
+            <div class="header-user-avatar">
+              <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&h=100&fit=crop&crop=face" alt="Admin avatar">
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Content -->
+    <div class="content-area page-content">
+      <!-- Filters -->
+      <div class="users-filters filters-bar">
+        <div class="filters-group">
+          <div class="form-input-wrapper" style="width: 320px;">
+            <input type="text" class="form-input" placeholder="البحث عن مستخدم بالاسم أو البريد...">
+            <span class="form-input-icon material-symbols-outlined">search</span>
+          </div>
+          <select class="form-select" style="min-width: 140px;">
+            <option value="">الحالة: الكل</option>
+            <option value="active">نشط</option>
+            <option value="suspended">معلق</option>
+          </select>
+          <select class="form-select" style="min-width: 140px;">
+            <option value="">الباقة: الكل</option>
+            <option value="pro">Pro</option>
+            <option value="premium">Premium</option>
+            <option value="free">Free</option>
+          </select>
+        </div>
+        <button class="btn btn-primary">
+          <span class="material-symbols-outlined">person_add</span>
+          <span>إضافة مستخدم</span>
+        </button>
+      </div>
+
+      <!-- Table -->
+      <div class="card-premium users-table-wrapper">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>الاسم والمستخدم</th>
+              <th>البريد الإلكتروني</th>
+              <th>نوع الباقة</th>
+              <th>تاريخ الانضمام</th>
+              <th>الحالة</th>
+              <th>الإجراءات</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>
+                <div class="table-user-cell">
+                  <div class="table-user-avatar">
+                    <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&h=100&fit=crop&crop=face" alt="سارة أحمد">
+                  </div>
+                  <div class="table-user-info">
+                    <h4>سارة أحمد</h4>
+                    <p>@sara_active</p>
+                  </div>
+                </div>
+              </td>
+              <td>sara.a@example.com</td>
+              <td><span class="plan-badge pro">PRO</span></td>
+              <td>12 أكتوبر 2023</td>
+              <td><span class="status-badge active">نشط</span></td>
+              <td>
+                <button class="table-action-btn" aria-label="More options">
+                  <span class="material-symbols-outlined">more_vert</span>
+                </button>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <div class="table-user-cell">
+                  <div class="table-user-avatar">
+                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&h=100&fit=crop&crop=face" alt="محمد خالد">
+                  </div>
+                  <div class="table-user-info">
+                    <h4>محمد خالد</h4>
+                    <p>@mkhalid_fit</p>
+                  </div>
+                </div>
+              </td>
+              <td>m.khaled@domain.com</td>
+              <td><span class="plan-badge premium">PREMIUM</span></td>
+              <td>25 سبتمبر 2023</td>
+              <td><span class="status-badge active">نشط</span></td>
+              <td>
+                <button class="table-action-btn" aria-label="More options">
+                  <span class="material-symbols-outlined">more_vert</span>
+                </button>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <div class="table-user-cell">
+                  <div class="table-user-avatar">
+                    <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&h=100&fit=crop&crop=face" alt="ليلى عمر">
+                  </div>
+                  <div class="table-user-info">
+                    <h4>ليلى عمر</h4>
+                    <p>@layla_o</p>
+                  </div>
+                </div>
+              </td>
+              <td>layla.omar@webmail.com</td>
+              <td><span class="plan-badge free">FREE</span></td>
+              <td>05 أغسطس 2023</td>
+              <td><span class="status-badge suspended">معلق</span></td>
+              <td>
+                <button class="table-action-btn" aria-label="More options">
+                  <span class="material-symbols-outlined">more_vert</span>
+                </button>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <div class="table-user-cell">
+                  <div class="table-user-avatar">
+                    <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100&h=100&fit=crop&crop=face" alt="يوسف سالم">
+                  </div>
+                  <div class="table-user-info">
+                    <h4>يوسف سالم</h4>
+                    <p>@youssef_s</p>
+                  </div>
+                </div>
+              </td>
+              <td>y.salem@provider.com</td>
+              <td><span class="plan-badge pro">PRO</span></td>
+              <td>20 يوليو 2023</td>
+              <td><span class="status-badge active">نشط</span></td>
+              <td>
+                <button class="table-action-btn" aria-label="More options">
+                  <span class="material-symbols-outlined">more_vert</span>
+                </button>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+
+        <!-- Pagination -->
+        <div class="table-pagination">
+          <div class="table-pagination-info">
+            عرض <strong>1 - 10</strong> من أصل <strong>1,248</strong> مستخدم
+          </div>
+          <div class="pagination-controls">
+            <button class="pagination-btn" aria-label="Previous page">
+              <span class="material-symbols-outlined">chevron_right</span>
+            </button>
+            <button class="pagination-btn active">1</button>
+            <button class="pagination-btn">2</button>
+            <button class="pagination-btn">3</button>
+            <span class="pagination-ellipsis">...</span>
+            <button class="pagination-btn">125</button>
+            <button class="pagination-btn" aria-label="Next page">
+              <span class="material-symbols-outlined">chevron_left</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <button class="btn-fab btn-primary md-hidden" aria-label="Add user">
+    <span class="material-symbols-outlined">add</span>
+  </button>
+
+  <script src="../assets/js/core/utils.js"></script>
+  <script src="../assets/js/core/app.js"></script>
+  <script src="../assets/js/components/sidebar.js"></script>
+  <script src="../assets/js/components/navbar.js"></script>
+</body>
+</html>

@@ -1,0 +1,273 @@
+/* ============================================
+   MIND BODY DASHBOARD - TABLES
+   ============================================ */
+
+/* ============================================
+   BASE TABLE
+   ============================================ */
+.data-table-wrapper {
+  overflow-x: auto;
+  border-radius: var(--radius-xxl);
+}
+
+.data-table {
+  width: 100%;
+  text-align: right;
+  border-collapse: separate;
+  border-spacing: 0;
+}
+
+.data-table thead {
+  background-color: rgba(255, 255, 255, 0.03);
+}
+
+.data-table thead th {
+  padding: var(--spacing-md) var(--spacing-xl);
+  font-size: var(--font-size-label-md);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-on-surface-variant);
+  text-transform: uppercase;
+  letter-spacing: var(--letter-spacing-label-md);
+  white-space: nowrap;
+  border-bottom: var(--border-subtle);
+}
+
+.data-table tbody tr {
+  transition: background-color var(--transition-base);
+  cursor: pointer;
+}
+
+.data-table tbody tr:hover {
+  background-color: #222222;
+}
+
+.data-table tbody td {
+  padding: var(--spacing-md) var(--spacing-xl);
+  font-size: var(--font-size-body-sm);
+  color: var(--color-on-surface-variant);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.04);
+  vertical-align: middle;
+}
+
+.data-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+/* ============================================
+   TABLE USER CELL
+   ============================================ */
+.table-user-cell {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-md);
+}
+
+.table-user-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  overflow: hidden;
+  background-color: var(--color-surface-container);
+  flex-shrink: 0;
+}
+
+.table-user-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.table-user-info h4 {
+  font-size: var(--font-size-body-md);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-on-surface);
+  margin-bottom: 2px;
+}
+
+.table-user-info p {
+  font-size: var(--font-size-body-sm);
+  color: var(--color-on-surface-variant);
+}
+
+/* ============================================
+   TABLE STATUS BADGE
+   ============================================ */
+.status-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--spacing-xs);
+  padding: var(--spacing-xs) var(--spacing-md);
+  border-radius: var(--radius-full);
+  font-size: var(--font-size-label-md);
+  font-weight: var(--font-weight-bold);
+  white-space: nowrap;
+}
+
+.status-badge::before {
+  content: '';
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.status-badge.active {
+  background-color: rgba(34, 197, 94, 0.1);
+  color: #22C55E;
+}
+
+.status-badge.active::before {
+  background-color: #22C55E;
+}
+
+.status-badge.suspended {
+  background-color: rgba(239, 68, 68, 0.1);
+  color: #EF4444;
+}
+
+.status-badge.suspended::before {
+  background-color: #EF4444;
+}
+
+.status-badge.processing {
+  background-color: rgba(255, 122, 0, 0.1);
+  color: var(--color-primary);
+}
+
+.status-badge.processing::before {
+  background-color: var(--color-primary);
+  animation: pulse 2s infinite;
+}
+
+.status-badge.stable {
+  background-color: rgba(34, 197, 94, 0.1);
+  color: #22C55E;
+}
+
+.status-badge.stable::before {
+  background-color: #22C55E;
+}
+
+/* ============================================
+   TABLE PLAN BADGE
+   ============================================ */
+.plan-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: var(--spacing-xs) var(--spacing-md);
+  border-radius: var(--radius-full);
+  font-size: var(--font-size-label-md);
+  font-weight: var(--font-weight-bold);
+  white-space: nowrap;
+}
+
+.plan-badge.pro {
+  background-color: rgba(255, 122, 0, 0.1);
+  color: var(--color-primary);
+  border: 1px solid rgba(255, 122, 0, 0.2);
+}
+
+.plan-badge.premium {
+  background-color: rgba(255, 255, 255, 0.05);
+  color: var(--color-secondary);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.plan-badge.free {
+  background-color: rgba(255, 255, 255, 0.03);
+  color: var(--color-on-surface-variant);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+/* ============================================
+   TABLE ACTIONS
+   ============================================ */
+.table-actions {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-xs);
+}
+
+.table-action-btn {
+  width: 36px;
+  height: 36px;
+  border-radius: var(--radius-lg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-on-surface-variant);
+  background: none;
+  border: none;
+  cursor: pointer;
+  transition: all var(--transition-base);
+}
+
+.table-action-btn:hover {
+  color: var(--color-primary);
+  background-color: rgba(255, 122, 0, 0.05);
+}
+
+/* ============================================
+   TABLE PAGINATION
+   ============================================ */
+.table-pagination {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--spacing-lg) var(--spacing-xl);
+  border-top: var(--border-subtle);
+  gap: var(--spacing-md);
+  flex-wrap: wrap;
+}
+
+.table-pagination-info {
+  font-size: var(--font-size-body-sm);
+  color: var(--color-on-surface-variant);
+}
+
+.table-pagination-info strong {
+  color: var(--color-on-surface);
+}
+
+.pagination-controls {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-xs);
+}
+
+.pagination-btn {
+  width: 40px;
+  height: 40px;
+  border-radius: var(--radius-lg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-on-surface-variant);
+  background: none;
+  border: var(--border-subtle);
+  cursor: pointer;
+  transition: all var(--transition-base);
+  font-size: var(--font-size-body-sm);
+}
+
+.pagination-btn:hover {
+  background-color: rgba(255, 255, 255, 0.05);
+  color: var(--color-on-surface);
+}
+
+.pagination-btn.active {
+  background-color: var(--color-primary-container);
+  color: var(--color-on-primary-container);
+  font-weight: var(--font-weight-bold);
+  border-color: var(--color-primary-container);
+}
+
+.pagination-btn:disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+}
+
+.pagination-ellipsis {
+  color: var(--color-on-surface-variant);
+  padding: 0 var(--spacing-sm);
+}

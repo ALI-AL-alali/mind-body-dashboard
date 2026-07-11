@@ -1,0 +1,244 @@
+/* ============================================
+   MIND BODY DASHBOARD - DESIGN SYSTEM TOKENS
+   ============================================ */
+
+:root {
+  /* ============================================
+     COLORS - Core Palette
+     ============================================ */
+
+  /* Background & Surface */
+  --color-background: #131313;
+  --color-background-deep: #0D0D0D;
+  --color-surface: #131313;
+  --color-surface-dim: #131313;
+  --color-surface-bright: #3a3939;
+
+  /* Surface Containers (Elevation Levels) */
+  --color-surface-container-lowest: #0e0e0e;
+  --color-surface-container-low: #1c1b1b;
+  --color-surface-container: #201f1f;
+  --color-surface-container-high: #2a2a2a;
+  --color-surface-container-highest: #353534;
+
+  /* Primary - Orange */
+  --color-primary: #ffb68b;
+  --color-on-primary: #522300;
+  --color-primary-container: #ff7a00;
+  --color-on-primary-container: #5c2800;
+  --color-inverse-primary: #994700;
+
+  /* Primary Fixed */
+  --color-primary-fixed: #ffdbc8;
+  --color-primary-fixed-dim: #ffb68b;
+  --color-on-primary-fixed: #321200;
+  --color-on-primary-fixed-variant: #753400;
+
+  /* Secondary - Gray */
+  --color-secondary: #c8c6c5;
+  --color-on-secondary: #303030;
+  --color-secondary-container: #474746;
+  --color-on-secondary-container: #b7b5b4;
+
+  /* Secondary Fixed */
+  --color-secondary-fixed: #e4e2e1;
+  --color-secondary-fixed-dim: #c8c6c5;
+  --color-on-secondary-fixed: #1b1c1c;
+  --color-on-secondary-fixed-variant: #474746;
+
+  /* Tertiary - Amber/Gold */
+  --color-tertiary: #ffb874;
+  --color-on-tertiary: #4b2800;
+  --color-tertiary-container: #ea8800;
+  --color-on-tertiary-container: #542d00;
+
+  /* Tertiary Fixed */
+  --color-tertiary-fixed: #ffdcbf;
+  --color-tertiary-fixed-dim: #ffb874;
+  --color-on-tertiary-fixed: #2d1600;
+  --color-on-tertiary-fixed-variant: #6a3b00;
+
+  /* Error */
+  --color-error: #ffb4ab;
+  --color-on-error: #690005;
+  --color-error-container: #93000a;
+  --color-on-error-container: #ffdad6;
+
+  /* Surface Variant */
+  --color-surface-variant: #353534;
+  --color-on-surface-variant: #e0c0af;
+
+  /* On Surface */
+  --color-on-surface: #e5e2e1;
+  --color-on-surface-variant: #e0c0af;
+
+  /* Inverse Surface */
+  --color-inverse-surface: #e5e2e1;
+  --color-inverse-on-surface: #313030;
+
+  /* Outline */
+  --color-outline: #a78b7c;
+  --color-outline-variant: #584235;
+
+  /* Surface Tint */
+  --color-surface-tint: #ffb68b;
+
+  /* ============================================
+     SEMANTIC COLORS - Status & Feedback
+     ============================================ */
+  --color-success: #22C55E;
+  --color-success-bg: rgba(34, 197, 94, 0.1);
+  --color-success-text: #22C55E;
+
+  --color-danger: #EF4444;
+  --color-danger-bg: rgba(239, 68, 68, 0.1);
+  --color-danger-text: #EF4444;
+
+  --color-warning: #F59E0B;
+  --color-warning-bg: rgba(245, 158, 11, 0.1);
+  --color-warning-text: #F59E0B;
+
+  --color-info: #3B82F6;
+  --color-info-bg: rgba(59, 130, 246, 0.1);
+  --color-info-text: #3B82F6;
+
+  /* ============================================
+     GRADIENTS
+     ============================================ */
+  --gradient-primary: linear-gradient(135deg, #FF7A00 0%, #FF9500 100%);
+  --gradient-primary-hover: linear-gradient(135deg, #FF8A10 0%, #FFA510 100%);
+  --gradient-surface: linear-gradient(180deg, #1A1A1A 0%, #131313 100%);
+  --gradient-hero: linear-gradient(180deg, #1A1A1A 0%, #0D0D0D 100%);
+
+  /* ============================================
+     TYPOGRAPHY
+     ============================================ */
+  --font-family: 'IBM Plex Sans Arabic', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  /* Font Sizes */
+  --font-size-display-lg: 48px;
+  --font-size-headline-xl: 32px;
+  --font-size-headline-lg: 24px;
+  --font-size-headline-md: 20px;
+  --font-size-body-lg: 18px;
+  --font-size-body-md: 16px;
+  --font-size-body-sm: 14px;
+  --font-size-label-md: 12px;
+  --font-size-label-sm: 10px;
+
+  /* Line Heights */
+  --line-height-display-lg: 60px;
+  --line-height-headline-xl: 40px;
+  --line-height-headline-lg: 32px;
+  --line-height-headline-md: 28px;
+  --line-height-body-lg: 28px;
+  --line-height-body-md: 24px;
+  --line-height-body-sm: 20px;
+  --line-height-label-md: 16px;
+  --line-height-label-sm: 14px;
+
+  /* Letter Spacing */
+  --letter-spacing-display-lg: -0.02em;
+  --letter-spacing-headline-xl: -0.01em;
+  --letter-spacing-label-md: 0.05em;
+
+  /* Font Weights */
+  --font-weight-light: 300;
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+
+  /* ============================================
+     SPACING
+     ============================================ */
+  --spacing-unit: 4px;
+  --spacing-xs: 4px;
+  --spacing-sm: 8px;
+  --spacing-md: 16px;
+  --spacing-lg: 24px;
+  --spacing-xl: 32px;
+  --spacing-xxl: 48px;
+  --spacing-xxxl: 64px;
+  --spacing-container: 32px;
+  --spacing-gutter: 24px;
+
+  /* ============================================
+     BORDER RADIUS
+     ============================================ */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  --radius-xxl: 20px;
+  --radius-full: 9999px;
+
+  /* ============================================
+     SHADOWS
+     ============================================ */
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.1);
+  --shadow-md: 0 4px 6px rgba(0, 0, 0, 0.1);
+  --shadow-lg: 0 10px 15px rgba(0, 0, 0, 0.1);
+  --shadow-primary: 0px 10px 30px rgba(255, 122, 0, 0.15);
+  --shadow-primary-hover: 0px 15px 40px rgba(255, 122, 0, 0.25);
+  --shadow-card: 0px 10px 30px rgba(255, 122, 0, 0.05);
+  --shadow-glow: 0 0 15px rgba(255, 122, 0, 0.15);
+
+  /* ============================================
+     BORDERS
+     ============================================ */
+  --border-subtle: 1px solid rgba(255, 255, 255, 0.04);
+  --border-light: 1px solid rgba(255, 255, 255, 0.08);
+  --border-medium: 1px solid rgba(255, 255, 255, 0.1);
+  --border-primary: 1px solid rgba(255, 122, 0, 0.3);
+  --border-error: 1px solid rgba(239, 68, 68, 0.2);
+  --border-success: 1px solid rgba(34, 197, 94, 0.2);
+
+  /* ============================================
+     TRANSITIONS
+     ============================================ */
+  --transition-fast: 0.15s ease;
+  --transition-base: 0.2s ease;
+  --transition-slow: 0.3s ease;
+  --transition-smooth: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+
+  /* ============================================
+     LAYOUT
+     ============================================ */
+  --sidebar-width: 280px;
+  --header-height: 80px;
+  --max-content-width: 1600px;
+
+  /* ============================================
+     Z-INDEX
+     ============================================ */
+  --z-sidebar: 50;
+  --z-header: 40;
+  --z-modal: 100;
+  --z-tooltip: 90;
+  --z-dropdown: 80;
+  --z-toast: 110;
+
+  /* ============================================
+     SCROLLBAR
+     ============================================ */
+  --scrollbar-width: 4px;
+  --scrollbar-track: transparent;
+  --scrollbar-thumb: rgba(255, 122, 0, 0.2);
+  --scrollbar-thumb-hover: rgba(255, 122, 0, 0.4);
+}
+
+/* ============================================
+   DARK MODE (Default)
+   ============================================ */
+.dark {
+  color-scheme: dark;
+}
+
+/* ============================================
+   RTL SUPPORT
+   ============================================ */
+[dir="rtl"] {
+  direction: rtl;
+  text-align: right;
+}

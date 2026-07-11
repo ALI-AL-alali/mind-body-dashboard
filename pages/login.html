@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>تسجيل دخول المدير العام - مايند بادي</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap">
+  <link rel="stylesheet" href="../assets/css/main.css">
+  <link rel="stylesheet" href="../assets/css/pages/login.css">
+  <link rel="stylesheet" href="../assets/css/main.css">
+</head>
+<body>
+  <a href="#main" class="skip-link">تخطي إلى المحتوى الرئيسي</a>
+
+  <div class="login-page">
+    <!-- Visual Section -->
+    <section class="login-visual" aria-hidden="true">
+      <div class="login-visual-content">
+        <!-- <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuDGNDlWJ2XQ2XSY7CE6MWFWMzyfBFneHYoyvEHMZc0hFEwivwWVstwtzjbgQ_jHN88Cau-4iIXqPCsirQNq9PLjCAcL0VDIvEunLEnl6YOnzxnvYFGGLHWuXlyWDK07sX0TlyejEUS7xqlka3r2nB_G2LJs4muIsJYuFhlgtDdyC80x-1wkTa9lb1oqrwov0dgOrhT4zjv8K32TtiOrDazl4o0Ne6740gS0jNAfu8_VKg3r76JX1kjB4RYrqGdjwHe7SRKbZQ5fzA", -->
+ <!-- alt="" class="login-visual-illustration animate-fade-up"> -->
+        <div class="animate-fade-up delay-200">
+          <h1>مرحبًا بك في لوحة تحكم <span>Mind Body</span></h1>
+          <p>إدارة شاملة لمنظومة اللياقة البدنية والذكاء الاصطناعي بكل سهولة ودقة.</p>
+        </div>
+      </div>
+      <div class="login-visual-stats">
+        <div class="login-stat-card animate-float">
+          <div class="login-stat-icon green"><span class="material-symbols-outlined">group</span></div>
+          <div class="login-stat-info"><p>المستخدمون النشطون</p><h4>12,450 <span class="text-success">+12%</span></h4></div>
+        </div>
+        <div class="login-stat-card animate-float" style="animation-delay: 0.5s;">
+          <div class="login-stat-icon orange"><span class="material-symbols-outlined">payments</span></div>
+          <div class="login-stat-info"><p>الإيرادات</p><h4>$124,500</h4></div>
+        </div>
+        <div class="login-stat-card animate-float" style="animation-delay: 1s;">
+          <div class="login-stat-icon blue"><span class="material-symbols-outlined">psychology</span></div>
+          <div class="login-stat-info"><p>تحليلات الذكاء الاصطناعي</p><h4>98% دقة</h4></div>
+        </div>
+        <div class="login-stat-card animate-float" style="animation-delay: 1.5s;">
+          <div class="login-stat-icon purple"><span class="material-symbols-outlined">account_balance_wallet</span></div>
+          <div class="login-stat-info"><p>رصيد المحفظة</p><h4>$45,230</h4></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Form Section -->
+    <main id="main" class="login-form-section">
+      <div class="login-form-wrapper animate-fade-up delay-400">
+        <div class="login-logo">
+          <span class="material-symbols-outlined filled">fitness_center</span>
+        </div>
+        <div class="login-title">
+          <h2>تسجيل دخول المدير العام</h2>
+          <p>مايند بادي - نظام الإدارة الذكي</p>
+        </div>
+
+        <div class="login-card">
+          <form id="login-form" class="stack-md" onsubmit="event.preventDefault()">
+            <div class="form-group">
+              <label class="form-label" for="email">البريد الإلكتروني</label>
+              <div class="form-input-wrapper">
+                <input type="email" id="email" class="form-input" placeholder="admin@mindbody.com" required>
+                <span class="form-input-icon material-symbols-outlined">alternate_email</span>
+              </div>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="password">كلمة المرور</label>
+              <div class="form-input-wrapper">
+                <input type="password" id="password" class="form-input" placeholder="••••••••" required>
+                <button type="button" id="password-toggle" class="form-input-icon-btn" aria-label="Toggle password visibility">
+                  <span class="material-symbols-outlined" id="password-icon">visibility</span>
+                </button>
+              </div>
+            </div>
+            <div class="login-options">
+              <label class="login-remember">
+                <input type="checkbox" class="form-checkbox">
+                <span>تذكرني</span>
+              </label>
+              <a href="#" class="login-forgot">نسيت كلمة المرور؟</a>
+            </div>
+            <div class="stack-sm">
+              <button type="submit" class="btn btn-primary btn-xl btn-block">
+                <span>دخول النظام</span>
+                <span class="material-symbols-outlined">login</span>
+              </button>
+              <button type="button" class="btn btn-secondary btn-block">
+                <span class="material-symbols-outlined">support_agent</span>
+                <span>الدعم الفني</span>
+              </button>
+            </div>
+          </form>
+        </div>
+
+        <div class="login-security">
+          <span class="material-symbols-outlined">lock</span>
+          <span>اتصال آمن ومحمي بتشفير 256-بت</span>
+        </div>
+
+        <footer class="login-footer">
+          <p>إصدار النظام 2.4.0 • © 2026 مايند بادي</p>
+        </footer>
+      </div>
+    </main>
+  </div>
+
+  <script src="../assets/js/core/utils.js"></script>
+  <script src="../assets/js/components/toast.js"></script>
+  <script src="../assets/js/pages/login.js"></script>
+</body>
+</html>

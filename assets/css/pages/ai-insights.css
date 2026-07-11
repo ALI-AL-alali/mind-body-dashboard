@@ -1,0 +1,19 @@
+/* ============================================
+   MIND BODY DASHBOARD - AI INSIGHTS PAGE
+   ============================================ */
+
+.ai-hero {
+  margin-bottom: var(--spacing-lg);
+}
+
+.ai-stats {
+  margin-bottom: var(--spacing-lg);
+}
+
+.ai-visualization {
+  margin-bottom: var(--spacing-lg);
+}
+
+.ai-table {
+  margin-bottom: var(--spacing-lg);
+}

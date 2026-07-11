@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html class="dark" dir="rtl" lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>مايند بادي | مركز التحليلات</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap">
+  <link rel="stylesheet" href="../assets/css/main.css">
+  <link rel="stylesheet" href="../assets/css/pages/analytics.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">تخطي إلى المحتوى الرئيسي</a>
+
+  <!-- Sidebar -->
+  <aside class="sidebar" role="navigation" aria-label="Sidebar navigation">
+    <div class="sidebar-brand">
+      <div class="sidebar-brand-logo">
+        <span class="material-symbols-outlined">psychology</span>
+      </div>
+      <div class="sidebar-brand-text">
+        <h1>مايند بادي</h1>
+        <p>مركز التحليلات المتكامل</p>
+      </div>
+    </div>
+    <nav class="sidebar-nav">
+      <a href="dashboard.html" class="sidebar-nav-item">
+        <span class="material-symbols-outlined">dashboard</span>
+        <span>لوحة التحكم</span>
+      </a>
+      <a href="users.html" class="sidebar-nav-item">
+        <span class="material-symbols-outlined">group</span>
+        <span>المستخدمون</span>
+      </a>
+      <a href="#" class="sidebar-nav-item">
+        <span class="material-symbols-outlined">fitness_center</span>
+        <span>المدربون</span>
+      </a>
+      <a href="#" class="sidebar-nav-item">
+        <span class="material-symbols-outlined">person</span>
+        <span>اللاعبون</span>
+      </a>
+      <a href="#" class="sidebar-nav-item">
+        <span class="material-symbols-outlined">account_balance_wallet</span>
+        <span>المحفظة</span>
+      </a>
+      <a href="#" class="sidebar-nav-item">
+        <span class="material-symbols-outlined">receipt_long</span>
+        <span>التحويلات المالية</span>
+      </a>
+      <a href="#" class="sidebar-nav-item">
+        <span class="material-symbols-outlined">card_membership</span>
+        <span>الاشتراكات</span>
+      </a>
+      <a href="#" class="sidebar-nav-item">
+        <span class="material-symbols-outlined">exercise</span>
+        <span>خطط التمرين</span>
+      </a>
+      <a href="#" class="sidebar-nav-item">
+        <span class="material-symbols-outlined">restaurant</span>
+        <span>خطط التغذية</span>
+      </a>
+      <a href="#" class="sidebar-nav-item">
+        <span class="material-symbols-outlined">history_edu</span>
+        <span>التمارين</span>
+      </a>
+      <a href="#" class="sidebar-nav-item">
+        <span class="material-symbols-outlined">calendar_today</span>
+        <span>جلسات التدريب</span>
+      </a>
+      <a href="#" class="sidebar-nav-item">
+        <span class="material-symbols-outlined">leaderboard</span>
+        <span>قائمة المتصدرين</span>
+      </a>
+      <a href="analytics.html" class="sidebar-nav-item active">
+        <span class="material-symbols-outlined filled">analytics</span>
+        <span>التحليلات</span>
+      </a>
+      <a href="#" class="sidebar-nav-item">
+        <span class="material-symbols-outlined">event</span>
+        <span>الفعاليات</span>
+      </a>
+      <a href="#" class="sidebar-nav-item">
+        <span class="material-symbols-outlined">star_rate</span>
+        <span>التقييمات</span>
+      </a>
+      <a href="#" class="sidebar-nav-item">
+        <span class="material-symbols-outlined">forum</span>
+        <span>مراقبة الدردشة</span>
+      </a>
+      <a href="#" class="sidebar-nav-item">
+        <span class="material-symbols-outlined">notifications</span>
+        <span>الإشعارات</span>
+      </a>
+      <a href="#" class="sidebar-nav-item">
+        <span class="material-symbols-outlined">ads_click</span>
+        <span>الإعلانات</span>
+      </a>
+      <a href="#" class="sidebar-nav-item">
+        <span class="material-symbols-outlined">report</span>
+        <span>التقارير</span>
+      </a>
+      <a href="settings.html" class="sidebar-nav-item">
+        <span class="material-symbols-outlined">settings</span>
+        <span>إعدادات النظام</span>
+      </a>
+    </nav>
+    <div class="sidebar-footer">
+      <a href="#" class="sidebar-nav-item">
+        <span class="material-symbols-outlined">account_circle</span>
+        <span>الملف الشخصي</span>
+      </a>
+      <a href="login.html" class="sidebar-nav-item logout">
+        <span class="material-symbols-outlined">logout</span>
+        <span>تسجيل الخروج</span>
+      </a>
+    </div>
+  </aside>
+
+  <div class="sidebar-overlay"></div>
+  <button class="sidebar-toggle" aria-label="Toggle sidebar">
+    <span class="material-symbols-outlined">menu</span>
+  </button>
+
+  <!-- Main Content -->
+  <main id="main-content" class="main-content">
+    <!-- Header -->
+    <header class="header">
+      <div class="header-inner">
+        <div class="header-left">
+          <div style="display: flex; align-items: center; gap: var(--spacing-sm);">
+            <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=64&h=64&fit=crop" alt="Logo" style="width: 32px; height: 32px; border-radius: var(--radius-md);">
+            <h2 class="header-title" style="color: #ffffff; font-size: var(--font-size-body-md);">مركز التحليلات</h2>
+          </div>
+          <div class="header-search">
+            <span class="material-symbols-outlined header-search-icon">search</span>
+            <input type="text" placeholder="بحث في السجلات والبيانات المزامنة..." aria-label="Search">
+          </div>
+        </div>
+        <div class="header-right">
+          <div class="header-actions">
+            <button class="header-action-btn" aria-label="Notifications">
+              <span class="material-symbols-outlined">notifications</span>
+              <span class="header-action-badge"></span>
+            </button>
+            <button class="header-action-btn" aria-label="Help">
+              <span class="material-symbols-outlined">help_outline</span>
+            </button>
+          </div>
+          <div class="header-user">
+            <div class="header-user-info">
+              <h4>أدمن التحليلات</h4>
+              <p>إدارة الأعمال والمالية</p>
+            </div>
+            <div class="header-user-avatar">
+              <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&h=100&fit=crop&crop=face" alt="Admin avatar">
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Content -->
+    <div class="content-area page-content">
+      <!-- Page Header -->
+      <div class="flex-row-between" style="margin-bottom: var(--spacing-lg);">
+        <div>
+          <h2 style="font-size: var(--font-size-headline-xl); font-weight: var(--font-weight-semibold); color: #ffffff; margin-bottom: var(--spacing-xs);">إدارة الأعمال والتحليل المالي</h2>
+          <p style="font-size: var(--font-size-body-md); color: var(--color-on-surface-variant);">نظرة شاملة على أداء المنصة المالي والنمو الاستراتيجي.</p>
+        </div>
+        <div style="display: flex; gap: var(--spacing-md);">
+          <button class="btn btn-secondary">
+            <span class="material-symbols-outlined">download</span>
+            <span>تصدير التقرير المالي</span>
+          </button>
+          <button class="btn btn-primary">
+            <span class="material-symbols-outlined">add</span>
+            <span>تسوية مالية جديدة</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Financial Stats -->
+      <section class="analytics-stats grid-4">
+        <div class="stat-card" style="border-right: 4px solid var(--color-primary-container);">
+          <p style="font-size: var(--font-size-body-sm); color: var(--color-on-surface-variant); margin-bottom: var(--spacing-xs);">إجمالي الإيرادات (YTD)</p>
+          <div style="display: flex; align-items: baseline; gap: var(--spacing-sm);">
+            <h3 style="font-size: 30px; font-weight: var(--font-weight-bold); color: #ffffff;">$1,452,000</h3>
+            <span style="color: var(--color-success); font-size: var(--font-size-label-md); font-weight: var(--font-weight-bold);">+18.5%</span>
+          </div>
+          <div class="progress-bar" style="margin-top: var(--spacing-md);">
+            <div class="progress-bar-fill" style="width: 75%;"></div>
+          </div>
+        </div>
+        <div class="stat-card" style="border-right: 4px solid var(--color-success);">
+          <p style="font-size: var(--font-size-body-sm); color: var(--color-on-surface-variant); margin-bottom: var(--spacing-xs);">صافي الأرباح</p>
+          <div style="display: flex; align-items: baseline; gap: var(--spacing-sm);">
+            <h3 style="font-size: 30px; font-weight: var(--font-weight-bold); color: #ffffff;">$892,400</h3>
+            <span style="color: var(--color-success); font-size: var(--font-size-label-md); font-weight: var(--font-weight-bold);">+12.1%</span>
+          </div>
+          <div class="progress-bar" style="margin-top: var(--spacing-md);">
+            <div class="progress-bar-fill success" style="width: 60%;"></div>
+          </div>
+        </div>
+        <div class="stat-card" style="border-right: 4px solid var(--color-info);">
+          <p style="font-size: var(--font-size-body-sm); color: var(--color-on-surface-variant); margin-bottom: var(--spacing-xs);">الاشتراكات النشطة</p>
+          <div style="display: flex; align-items: baseline; gap: var(--spacing-sm);">
+            <h3 style="font-size: 30px; font-weight: var(--font-weight-bold); color: #ffffff;">12,450</h3>
+            <span style="color: var(--color-info); font-size: var(--font-size-label-md); font-weight: var(--font-weight-bold);">نمو مستمر</span>
+          </div>
+          <div class="progress-bar" style="margin-top: var(--spacing-md);">
+            <div class="progress-bar-fill info" style="width: 85%;"></div>
+          </div>
+        </div>
+        <div class="stat-card" style="border-right: 4px solid var(--color-tertiary);">
+          <p style="font-size: var(--font-size-body-sm); color: var(--color-on-surface-variant); margin-bottom: var(--spacing-xs);">متوسط قيمة المعاملة</p>
+          <div style="display: flex; align-items: baseline; gap: var(--spacing-sm);">
+            <h3 style="font-size: 30px; font-weight: var(--font-weight-bold); color: #ffffff;">$84.20</h3>
+            <span style="color: var(--color-danger); font-size: var(--font-size-label-md); font-weight: var(--font-weight-bold);">-2.4%</span>
+          </div>
+          <div class="progress-bar" style="margin-top: var(--spacing-md);">
+            <div class="progress-bar-fill" style="width: 45%;"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Financial Chart & Wallet -->
+      <section class="analytics-visualization grid-2-1">
+        <div class="card-premium" style="padding: var(--spacing-xl); height: 500px; display: flex; flex-direction: column;">
+          <div class="chart-header">
+            <div class="chart-title">
+              <h3>الأداء المالي السنوي</h3>
+              <p>مقارنة الإيرادات مقابل المصروفات (ألف دولار)</p>
+            </div>
+            <div class="chart-controls">
+              <button class="chart-control-btn active">إيرادات</button>
+              <button class="chart-control-btn">نمو المشتركين</button>
+            </div>
+          </div>
+          <div class="bar-chart" style="flex: 1;">
+            <div class="bar-chart-grid">
+              <div class="bar-chart-grid-line"></div>
+              <div class="bar-chart-grid-line"></div>
+              <div class="bar-chart-grid-line"></div>
+              <div class="bar-chart-grid-line"></div>
+            </div>
+            <div class="bar-chart-item" style="height: 40%;">
+              <div class="bar-chart-bar-bg" style="height: 100%;">
+                <div class="bar-chart-bar" style="height: 80%;"></div>
+              </div>
+              <span class="bar-chart-label">يناير</span>
+            </div>
+            <div class="bar-chart-item" style="height: 55%;">
+              <div class="bar-chart-bar-bg" style="height: 100%;">
+                <div class="bar-chart-bar" style="height: 85%;"></div>
+              </div>
+              <span class="bar-chart-label">فبراير</span>
+            </div>
+            <div class="bar-chart-item" style="height: 75%;">
+              <div class="bar-chart-bar-bg" style="height: 100%;">
+                <div class="bar-chart-bar" style="height: 90%;"></div>
+              </div>
+              <span class="bar-chart-label">مارس</span>
+            </div>
+            <div class="bar-chart-item" style="height: 65%;">
+              <div class="bar-chart-bar-bg" style="height: 100%;">
+                <div class="bar-chart-bar" style="height: 75%;"></div>
+              </div>
+              <span class="bar-chart-label">أبريل</span>
+            </div>
+            <div class="bar-chart-item" style="height: 85%;">
+              <div class="bar-chart-bar-bg" style="height: 100%;">
+                <div class="bar-chart-bar" style="height: 95%;"></div>
+              </div>
+              <span class="bar-chart-label">مايو</span>
+            </div>
+            <div class="bar-chart-item" style="height: 95%;">
+              <div class="bar-chart-bar-bg" style="height: 100%;">
+                <div class="bar-chart-bar" style="height: 100%;"></div>
+              </div>
+              <span class="bar-chart-label">يونيو</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Wallet Widget -->
+        <div class="card-premium" style="padding: var(--spacing-xl); display: flex; flex-direction: column; height: 500px;">
+          <div style="display: flex; align-items: center; gap: var(--spacing-sm); margin-bottom: var(--spacing-xl);">
+            <span class="material-symbols-outlined filled" style="color: var(--color-primary);">account_balance_wallet</span>
+            <h3 class="text-headline-md text-white">نظرة على المحفظة</h3>
+          </div>
+          <div style="background: linear-gradient(135deg, rgba(255,122,0,0.2) 0%, transparent 100%); padding: var(--spacing-xl); border-radius: var(--radius-xl); border: 1px solid rgba(255,122,0,0.2); margin-bottom: var(--spacing-xl);">
+            <p style="font-size: var(--font-size-label-md); color: var(--color-on-surface-variant); margin-bottom: var(--spacing-sm);">إجمالي رصيد المنصة</p>
+            <h4 style="font-size: 36px; font-weight: var(--font-weight-bold); color: #ffffff; margin-bottom: var(--spacing-md);">$3,240,500.00</h4>
+            <div style="display: flex; justify-content: space-between; align-items: center;">
+              <span style="padding: 2px 8px; background: rgba(34,197,94,0.1); color: var(--color-success); border-radius: var(--radius-md); font-size: var(--font-size-label-md);">قابل للسحب: $1.2M</span>
+              <span style="font-size: var(--font-size-label-md); color: var(--color-on-surface-variant);">محدث: الآن</span>
+            </div>
+          </div>
+          <h4 style="font-size: var(--font-size-body-sm); font-weight: var(--font-weight-bold); color: #ffffff; margin-bottom: var(--spacing-md);">أحدث التحويلات</h4>
+          <div style="display: flex; flex-direction: column; gap: var(--spacing-md); overflow-y: auto; flex: 1;">
+            <div class="transaction-card">
+              <div style="display: flex; align-items: center; gap: var(--spacing-sm);">
+                <div class="transaction-card-icon incoming">
+                  <span class="material-symbols-outlined" style="font-size: 16px;">arrow_downward</span>
+                </div>
+                <div class="transaction-card-info">
+                  <h4>إيداع اشتراك</h4>
+                  <p>عبر بطاقة فيزا</p>
+                </div>
+              </div>
+              <span class="transaction-card-amount incoming">+$249.00</span>
+            </div>
+            <div class="transaction-card">
+              <div style="display: flex; align-items: center; gap: var(--spacing-sm);">
+                <div class="transaction-card-icon outgoing">
+                  <span class="material-symbols-outlined" style="font-size: 16px;">arrow_upward</span>
+                </div>
+                <div class="transaction-card-info">
+                  <h4>تحويل للمدرب</h4>
+                  <p>سامي أحمد</p>
+                </div>
+              </div>
+              <span class="transaction-card-amount outgoing">-$1,200.00</span>
+            </div>
+            <div class="transaction-card">
+              <div style="display: flex; align-items: center; gap: var(--spacing-sm);">
+                <div class="transaction-card-icon incoming">
+                  <span class="material-symbols-outlined" style="font-size: 16px;">arrow_downward</span>
+                </div>
+                <div class="transaction-card-info">
+                  <h4>إيداع باقة Pro</h4>
+                  <p>آبل باي</p>
+                </div>
+              </div>
+              <span class="transaction-card-amount incoming">+$599.00</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Analytics Hub -->
+      <section class="analytics-hub">
+        <div class="card-premium" style="padding: var(--spacing-xl); min-height: 400px;">
+          <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: var(--spacing-xl); padding-bottom: var(--spacing-md); border-bottom: var(--border-subtle); flex-wrap: wrap; gap: var(--spacing-md);">
+            <div style="display: flex; align-items: center; gap: var(--spacing-sm);">
+              <span class="material-symbols-outlined" style="color: var(--color-primary);">analytics</span>
+              <h3 class="text-headline-md text-white">مركز التحليلات (Analytics Hub)</h3>
+            </div>
+            <div style="display: flex; gap: var(--spacing-md);">
+              <button class="tab active">الأعمال</button>
+              <button class="tab">المالية</button>
+              <button class="tab">المستخدمون</button>
+              <button class="tab">المدربون</button>
+            </div>
+          </div>
+          <div class="grid-3">
+            <div class="insight-card border-accent">
+              <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: var(--spacing-md);">
+                <div style="padding: var(--spacing-sm); background: rgba(255,122,0,0.1); border-radius: var(--radius-lg); color: var(--color-primary);">
+                  <span class="material-symbols-outlined">trending_up</span>
+                </div>
+                <span style="font-size: var(--font-size-label-md); color: var(--color-on-surface-variant);">تحديث منذ ساعة</span>
+              </div>
+              <h4 style="font-size: var(--font-size-body-md); font-weight: var(--font-weight-bold); color: #ffffff; margin-bottom: var(--spacing-sm);">كفاءة الاستبقاء (Retention)</h4>
+              <p style="font-size: var(--font-size-body-sm); color: var(--color-on-surface-variant); line-height: 1.6; margin-bottom: var(--spacing-md);">ارتفع معدل تجديد الاشتراكات السنوية بنسبة 12% هذا الشهر بعد إطلاق نظام المكافآت الجديد.</p>
+              <div style="display: flex; align-items: center; gap: var(--spacing-sm);">
+                <span class="glow-dot green"></span>
+                <span style="font-size: var(--font-size-label-md); font-weight: var(--font-weight-bold); color: var(--color-success);">أداء ممتاز</span>
+              </div>
+            </div>
+            <div class="insight-card border-accent-tertiary">
+              <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: var(--spacing-md);">
+                <div style="padding: var(--spacing-sm); background: rgba(255,184,116,0.1); border-radius: var(--radius-lg); color: var(--color-tertiary);">
+                  <span class="material-symbols-outlined">payments</span>
+                </div>
+                <span style="font-size: var(--font-size-label-md); color: var(--color-on-surface-variant);">تحديث منذ 4 ساعات</span>
+              </div>
+              <h4 style="font-size: var(--font-size-body-md); font-weight: var(--font-weight-bold); color: #ffffff; margin-bottom: var(--spacing-sm);">تحليل تكلفة الاستحواذ (CAC)</h4>
+              <p style="font-size: var(--font-size-body-sm); color: var(--color-on-surface-variant); line-height: 1.6; margin-bottom: var(--spacing-md);">انخفضت تكلفة الحصول على مشترك جديد عبر إعلانات إنستغرام بنسبة 8% مع تحسن الاستهداف.</p>
+              <div style="display: flex; align-items: center; gap: var(--spacing-sm);">
+                <span class="glow-dot orange"></span>
+                <span style="font-size: var(--font-size-label-md); font-weight: var(--font-weight-bold); color: var(--color-tertiary);">فرصة تحسين</span>
+              </div>
+            </div>
+            <div class="insight-card border-accent-blue">
+              <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: var(--spacing-md);">
+                <div style="padding: var(--spacing-sm); background: rgba(59,130,246,0.1); border-radius: var(--radius-lg); color: var(--color-info);">
+                  <span class="material-symbols-outlined">groups</span>
+                </div>
+                <span style="font-size: var(--font-size-label-md); color: var(--color-on-surface-variant);">تحديث منذ يوم</span>
+              </div>
+              <h4 style="font-size: var(--font-size-body-md); font-weight: var(--font-weight-bold); color: #ffffff; margin-bottom: var(--spacing-sm);">نشاط المدربين</h4>
+              <p style="font-size: var(--font-size-body-sm); color: var(--color-on-surface-variant); line-height: 1.6; margin-bottom: var(--spacing-md);">أعلى 10% من المدربين يولدون 65% من إجمالي الإيرادات. نوصي ببرنامج لرفع كفاءة البقية.</p>
+              <div style="display: flex; align-items: center; gap: var(--spacing-sm);">
+                <span class="glow-dot" style="background: var(--color-info);"></span>
+                <span style="font-size: var(--font-size-label-md); font-weight: var(--font-weight-bold); color: var(--color-info);">رؤية استراتيجية</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Bottom Section -->
+      <section class="analytics-bottom grid-2">
+        <div class="card-premium" style="padding: var(--spacing-lg);">
+          <h3 class="text-headline-md text-white" style="margin-bottom: var(--spacing-lg);">التقارير المالية الأخيرة</h3>
+          <div class="stack-md">
+            <div class="activity-card">
+              <div style="display: flex; align-items: center; gap: var(--spacing-md);">
+                <span class="material-symbols-outlined" style="color: var(--color-primary);">picture_as_pdf</span>
+                <div>
+                  <h4 style="font-size: var(--font-size-body-sm); font-weight: var(--font-weight-bold);">تقرير الربع الثاني 2026</h4>
+                  <p style="font-size: var(--font-size-label-md); color: var(--color-on-surface-variant);">ملخص الأداء المالي والنمو</p>
+                </div>
+              </div>
+              <span style="font-size: var(--font-size-label-md); color: var(--color-on-surface-variant);">أمس، 4:30 م</span>
+            </div>
+            <div class="activity-card">
+              <div style="display: flex; align-items: center; gap: var(--spacing-md);">
+                <span class="material-symbols-outlined" style="color: var(--color-primary);">picture_as_pdf</span>
+                <div>
+                  <h4 style="font-size: var(--font-size-body-sm); font-weight: var(--font-weight-bold);">كشف تسوية عمولات المدربين</h4>
+                  <p style="font-size: var(--font-size-label-md); color: var(--color-on-surface-variant);">شهر مايو - الرياض والدمام</p>
+                </div>
+              </div>
+              <span style="font-size: var(--font-size-label-md); color: var(--color-on-surface-variant);">01 يونيو 2026</span>
+            </div>
+          </div>
+        </div>
+        <div class="card-premium" style="padding: var(--spacing-lg);">
+          <h3 class="text-headline-md text-white" style="margin-bottom: var(--spacing-lg);">حالة المنصة</h3>
+          <div class="grid-2" style="gap: var(--spacing-md);">
+            <div class="metric-card">
+              <p class="metric-card-label">زمن استجابة الدفع</p>
+              <p class="metric-card-value success">1.2s</p>
+            </div>
+            <div class="metric-card">
+              <p class="metric-card-label">معدل نجاح المعاملات</p>
+              <p class="metric-card-value">99.9%</p>
+            </div>
+            <div class="metric-card">
+              <p class="metric-card-label">تغطية الخادم</p>
+              <p class="metric-card-value success">نشط</p>
+            </div>
+            <div class="metric-card">
+              <p class="metric-card-label">إجمالي الحركات اليومية</p>
+              <p class="metric-card-value">4,230</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <script src="../assets/js/core/utils.js"></script>
+  <script src="../assets/js/core/app.js"></script>
+  <script src="../assets/js/components/sidebar.js"></script>
+  <script src="../assets/js/components/navbar.js"></script>
+  <script src="../assets/js/components/charts.js"></script>
+</body>
+</html>
